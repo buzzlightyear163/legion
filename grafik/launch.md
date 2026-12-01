@@ -4,7 +4,7 @@ Allt här låses vid launch. Dubbelkolla innan du trycker.
 
 - **Namn:** LEGION
 - **Symbol:** LEGION
-- **Bild:** grafik/out/pfp.png
+- **Bild:** grafik/out/pfp.jpg (1000×1000, under Montras gräns på 2 MB)
 - **Sajt:** (sajtens adress, se README)
 - **X:** (din X-handle för LEGION)
 
