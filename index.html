@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="graphite" data-type="wide">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LEGION | Watch them ape. Copy the winner.</title>
+<meta name="description" content="100 AI agents in 10 cohorts paper-trade every new Montra launch on live prices. See which entry actually makes money on Montra right now.">
+<meta property="og:title" content="LEGION | Watch them ape. Copy the winner.">
+<meta property="og:description" content="100 AI agents in 10 cohorts paper-trade every new Montra launch on live prices. See which entry actually makes money on Montra right now.">
+<meta property="og:image" content="https://{{DOMAIN}}/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="fav.png">
+<link rel="preload" href="fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/geist-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"mk-head";src:url("fonts/mona-sans-latin-wdth-normal.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;font-stretch:75% 125%}@font-face{font-family:"mk-body";src:url("fonts/geist-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}@font-face{font-family:"mk-mono";src:url("fonts/geist-mono-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}</style>
+<style>/* montrakit · shared style for Montra (Elysium) project sites.
+   Theme: <html data-theme="petrol|arctic|ice|indigo|graphite">  Type: data-type="wide|grotesk|inter|manrope|serif" (fonts are written by build.py)
+   Layout classes on <body>: l-frame (Halcyon), l-split (Leyora/NullSwap/Shade), l-shell (Corpus). */
+:root,[data-theme=petrol]{
+  --bg:#0c171c;--bg-2:#0f1d22;--surface:#132328;--surface-2:#182b31;--line:rgba(146,240,216,.09);--line-2:#263f42;
+  --ink:#f0f8f5;--ink-2:#a7bbb8;--ink-3:#7f9693;--faint:#53736e;
+  --accent:#92f0d8;--accent-ink:#0c171c;--btn:#f0f8f5;--btn-ink:#0c171c;--up:#8cc9ad;--down:#e8838a;
+  --sky-1:#9dbdb9;--sky-2:#45686a;--sky-3:#132629;--light:#eef7f3;--light-ink:#0c171c;--light-2:#56706d;
+  color-scheme:dark}
+[data-theme=arctic]{
+  --bg:#05080b;--bg-2:#0a1118;--surface:#0e161c;--surface-2:#131f27;--line:rgba(255,255,255,.08);--line-2:#1c303e;
+  --ink:#f0f3f4;--ink-2:rgba(240,243,244,.72);--ink-3:rgba(240,243,244,.5);--faint:rgba(240,243,244,.28);
+  --accent:#b7d0dc;--accent-ink:#10191f;--btn:#b7d0dc;--btn-ink:#10191f;--up:#9fd6b9;--down:#f0868b;
+  --sky-1:#cfdee5;--sky-2:#5d7684;--sky-3:#0f1a21;--light:#f0f3f4;--light-ink:#10191f;--light-2:#5c6d76;
+  color-scheme:dark}
+[data-theme=ice]{
+  --bg:#0d181c;--bg-2:#08141a;--surface:#102027;--surface-2:#142a33;--line:rgba(255,255,255,.07);--line-2:#1d3540;
+  --ink:#e8eaed;--ink-2:#b9c4c8;--ink-3:#8b9ba0;--faint:#55676d;
+  --accent:#6fcde8;--accent-ink:#05222c;--btn:#e8eaed;--btn-ink:#0d181c;--up:#7fe0b5;--down:#f08a8a;
+  --sky-1:#a9dcec;--sky-2:#2f5a68;--sky-3:#0b1a20;--light:#eaf4f7;--light-ink:#0d181c;--light-2:#55707a;
+  color-scheme:dark}
+[data-theme=indigo]{
+  --bg:#07080f;--bg-2:#0b0d18;--surface:#10121f;--surface-2:#151829;--line:#1c1f33;--line-2:#2a2f4d;
+  --ink:#eeeff5;--ink-2:#c2c5d8;--ink-3:#8a8fad;--faint:#5a5f7e;
+  --accent:#8c94ff;--accent-ink:#ffffff;--btn:#4a56e8;--btn-ink:#ffffff;--up:#7fd8b0;--down:#f0797a;
+  --sky-1:#8c94ff;--sky-2:#2a3080;--sky-3:#0b0c18;--light:#eeeff5;--light-ink:#07080f;--light-2:#5a5f7e;
+  color-scheme:dark}
+[data-theme=graphite]{
+  --bg:#111312;--bg-2:#161817;--surface:#181a19;--surface-2:#1f2120;--line:rgba(255,255,255,.09);--line-2:#2e312f;
+  --ink:#f2f2ee;--ink-2:#b4b6b3;--ink-3:#8a8c89;--faint:#5e605d;
+  --accent:#9cc4e4;--accent-ink:#0e1013;--btn:#f2f2ee;--btn-ink:#111312;--up:#7fd1a4;--down:#ee8a80;
+  --sky-1:#7ea6d8;--sky-2:#1d3554;--sky-3:#0c0f14;--light:#f2f2ee;--light-ink:#111312;--light-2:#5e605d;
+  color-scheme:dark}
+:root{--head:"mk-head",ui-sans-serif,system-ui,sans-serif;--sans:"mk-body",ui-sans-serif,system-ui,sans-serif;--mono:"mk-mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --r:12px;--max:1240px;--gut:clamp(18px,3.4vw,40px);--ease:cubic-bezier(.16,1,.3,1)}
+[data-type=wide]{--h-w:400;--h-ls:-.045em;--h-st:125%;--h-lh:1.02}
+[data-type=grotesk]{--h-w:400;--h-ls:-.045em;--h-st:100%;--h-lh:1.02}
+[data-type=inter]{--h-w:600;--h-ls:-.045em;--h-st:100%;--h-lh:1}
+[data-type=manrope]{--h-w:600;--h-ls:-.04em;--h-st:100%;--h-lh:1.02}
+[data-type=serif]{--h-w:400;--h-ls:-.015em;--h-st:100%;--h-lh:1.04}
+
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{font-family:var(--head);font-weight:var(--h-w);letter-spacing:var(--h-ls);font-stretch:var(--h-st);line-height:var(--h-lh);text-wrap:balance}
+h3{letter-spacing:calc(var(--h-ls) * .5)}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+::selection{background:var(--accent);color:var(--accent-ink)}
+:focus-visible{outline:1.5px solid var(--accent);outline-offset:2px}
+section{scroll-margin-top:84px}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
+.mono{font-family:var(--mono)}
+.muted{color:var(--ink-3)}
+.acc{color:var(--accent)}
+.up{color:var(--up)}.down{color:var(--down)}
+
+/* type scale */
+.display{font-size:clamp(46px,6.6vw,100px)}
+.h2{font-size:clamp(32px,4vw,58px)}
+.h3{font-size:clamp(22px,2vw,28px)}
+.display em,.h2 em{font-style:normal;color:var(--accent)}
+.display .dim,.h2 .dim{color:var(--ink-3)}
+[data-type=serif] .display em,[data-type=serif] .h2 em{font-style:italic}
+.lede{font-size:clamp(16px,1.25vw,19px);line-height:1.5;color:var(--ink-2);max-width:34em}
+.label{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.label.pre::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.label.br::before{content:"[";color:var(--faint)}.label.br::after{content:"]";color:var(--faint)}
+.head{display:flex;flex-direction:column;gap:18px;margin-bottom:clamp(36px,4.6vw,64px)}
+.head.row{flex-direction:row;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.head.row .lede{max-width:28em}
+.sec{padding-block:clamp(72px,9vw,128px)}
+
+/* buttons, chips, lamp */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--line-2);background:transparent;font-size:15px;font-weight:500;white-space:nowrap;transition:background .2s,border-color .2s,color .2s,transform .2s var(--ease)}
+.btn:hover{border-color:var(--ink-3)}
+.btn.pri{background:var(--btn);border-color:var(--btn);color:var(--btn-ink)}
+.btn.pri:hover{filter:brightness(1.08)}
+.btn.acc{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.sm{height:36px;padding:0 15px;font-size:13.5px}
+.btn.br{border-radius:8px;font-family:var(--mono);font-size:13px}
+.btn.br::before{content:"[";color:var(--ink-3)}.btn.br::after{content:"]";color:var(--ink-3)}
+.btn svg{width:15px;height:15px}
+.arrow::after{content:"↗";font-family:var(--mono);font-size:.9em;opacity:.7}
+.chip{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 12px;border:1px solid var(--line-2);border-radius:999px;background:color-mix(in srgb,var(--bg) 60%,transparent);font-family:var(--mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.chip button{border:0;background:none;padding:0;color:var(--ink-3);font-family:var(--mono);font-size:12px}
+.chip button:hover{color:var(--ink)}
+.tag{display:inline-flex;align-items:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.tag.dim{color:var(--ink-3);border-color:var(--line-2)}
+.tag.up{color:var(--up);border-color:color-mix(in srgb,var(--up) 35%,transparent)}
+.dot{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
+.dot::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ink-3)}
+.dot.live{color:var(--ink-2)}.dot.live::before{background:var(--up);box-shadow:0 0 0 3px color-mix(in srgb,var(--up) 22%,transparent);animation:pulse 2.4s infinite}
+.dot.prev::before{background:var(--accent)}
+.dot.off::before{background:var(--down)}
+@keyframes pulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--up) 0%,transparent)}}
+.av{position:relative;flex:none;width:30px;height:30px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line-2);display:inline-flex;align-items:center;justify-content:center;overflow:hidden;font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--accent)}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bar{height:4px;border-radius:4px;background:var(--line-2);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:4px;min-width:2px}
+
+/* panels */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.plate{background:linear-gradient(160deg,var(--surface-2) 0%,var(--surface) 55%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:var(--r)}
+.window{background:color-mix(in srgb,var(--surface) 92%,transparent);border:1px solid var(--line-2);border-radius:14px;overflow:hidden;box-shadow:0 40px 120px -40px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.02) inset;backdrop-filter:blur(14px)}
+.window .bar-t{display:flex;align-items:center;justify-content:space-between;gap:12px;height:48px;padding:0 16px;border-bottom:1px solid var(--line)}
+.window .bar-t .who{display:flex;align-items:center;gap:10px;font-weight:500;font-size:14px}
+.window .bar-t .who svg{width:18px;height:18px}
+.window .tabs{display:flex;gap:4px}
+.window .tabs span{font-size:12.5px;color:var(--ink-3);padding:5px 10px;border-radius:999px}
+.window .tabs span.on{background:var(--surface-2);color:var(--ink)}
+.window .body{padding:18px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:9px 22px;font-family:var(--mono);font-size:13px}
+.kv dt{color:var(--ink-3)}.kv dd{margin:0;color:var(--ink);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.field{display:flex;align-items:center;gap:10px;height:50px;padding:0 8px 0 16px;border:1px solid var(--line-2);border-radius:10px;background:var(--bg-2)}
+.field:focus-within{border-color:var(--accent)}
+.field input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:var(--mono);font-size:14px}
+.field input::placeholder{color:var(--ink-3)}
+
+/* CA row (Shade) */
+.carow{display:flex;flex-direction:column;gap:8px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:color-mix(in srgb,var(--surface) 70%,transparent);max-width:520px}
+.carow .t{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.carow .t b{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--accent);font-weight:500}
+.carow .t span{display:flex;gap:6px}
+.carow code{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.carow .mini{height:26px;padding:0 10px;border-radius:6px;border:1px solid var(--line-2);background:transparent;font-size:12px;color:var(--ink-2)}
+.carow .mini:hover{color:var(--ink);border-color:var(--ink-3)}
+
+/* spec cards (Leyora) */
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.spec{padding:22px 22px 20px;display:flex;flex-direction:column;gap:14px;min-height:220px}
+.spec .ic{width:18px;height:18px;color:var(--ink-3)}
+.spec .n{display:flex;align-items:baseline;gap:8px;margin-top:auto}
+.spec .n b{font-family:var(--head);font-weight:var(--h-w);font-stretch:var(--h-st);font-size:clamp(40px,3.6vw,56px);letter-spacing:-.04em;line-height:1}
+.spec .n small{font-size:15px;color:var(--ink-2)}
+.spec .rule{height:1px;background-image:linear-gradient(90deg,var(--ink-3) 50%,transparent 0);background-size:6px 1px;opacity:.55}
+.spec .cap{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.spec .mini-bars{display:flex;align-items:flex-end;gap:4px;height:26px}
+.spec .mini-bars i{flex:1;background:color-mix(in srgb,var(--accent) 55%,transparent);border-radius:1px}
+
+/* numbered steps (NullSwap) */
+.steps{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.steps .side{position:sticky;top:110px;display:flex;flex-direction:column;gap:22px}
+.steps .big{font-family:var(--mono);font-size:clamp(56px,6vw,88px);line-height:1;color:var(--accent);letter-spacing:-.04em}
+.steps .big small{font-size:.24em;color:var(--ink-3);letter-spacing:.06em;margin-left:6px}
+.steps ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.steps li{position:relative;padding:22px 22px 22px 58px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.steps li::before{content:attr(data-n);position:absolute;left:20px;top:22px;font-family:var(--mono);font-size:12px;color:var(--accent)}
+.steps li b{display:block;font-family:var(--head);font-weight:var(--h-w);font-stretch:var(--h-st);font-size:22px;letter-spacing:-.02em;margin-bottom:6px}
+.steps li p{color:var(--ink-2);font-size:14.5px}
+
+/* proof panel (Shade): what the chain shows vs what you see */
+.proof{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px}
+.proof .p{padding:22px 24px}
+.proof .p .label{margin-bottom:16px}
+.proof .big{font-family:var(--mono);font-size:clamp(46px,5vw,74px);letter-spacing:-.04em;line-height:1;margin:6px 0 12px}
+.pnote{font-size:13.5px;color:var(--ink-3);margin-top:16px;max-width:52em}
+
+/* numbered columns */
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cols3>div{border-top:1px solid var(--line-2);padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.cols3 .k{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.cols3 h3{font-size:clamp(22px,2vw,28px)}
+.cols3 p{color:var(--ink-2);font-size:14.5px}
+
+/* feature cards with arrow (Corpus) */
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+.feats a{position:relative;display:flex;flex-direction:column;gap:6px;padding:20px 22px 26px;border-right:1px solid var(--line);transition:background .2s}
+.feats a:last-child{border-right:0}
+.feats a:hover{background:var(--surface-2)}
+.feats a b{font-weight:500;font-size:16px}
+.feats a span{font-size:13.5px;color:var(--ink-3)}
+.feats a::after{content:"↗";position:absolute;right:18px;top:18px;font-family:var(--mono);color:var(--ink-3)}
+
+/* index list (Halcyon): big stacked words, one lit */
+.index{display:flex;flex-direction:column;gap:2px}
+.index button{all:unset;cursor:pointer;font-family:var(--head);font-weight:var(--h-w);font-stretch:var(--h-st);letter-spacing:var(--h-ls);font-size:clamp(34px,4.4vw,64px);line-height:1.08;color:var(--faint);transition:color .3s}
+.index button.on,.index button:hover{color:var(--ink)}
+.index-copy{font-size:15px;color:var(--ink-2);max-width:30em;min-height:4.6em}
+
+/* token + fees */
+.tok{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px}
+.tok .p{padding:24px}
+.tok .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:18px}
+.tok .stats div{background:var(--surface);padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.tok .stats small{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.tok .stats b{font-family:var(--mono);font-size:22px;font-weight:500;letter-spacing:-.02em}
+.split{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.split .seg{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center}
+.split .seg span{font-size:14px;color:var(--ink-2)}
+.split .seg b{font-family:var(--mono);font-size:14px;font-weight:500}
+.split .seg .bar{grid-column:1/-1;height:6px}
+.grad{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.grad .t{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+.grad .bar{height:6px}
+
+/* Montra feed */
+.feed{overflow:hidden}
+.feed .fh{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.feed .ft{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:999px}
+.feed .ft button{height:28px;padding:0 12px;border:0;border-radius:999px;background:transparent;font-size:13px;color:var(--ink-3)}
+.feed .ft button.on{background:var(--surface-2);color:var(--ink)}
+.feed .thead,.feed .trow{display:grid;grid-template-columns:minmax(0,2.2fr) repeat(3,minmax(0,1fr)) minmax(0,1.3fr);gap:14px;align-items:center;padding:0 18px}
+.feed .thead{height:36px;border-bottom:1px solid var(--line)}
+.feed .thead span{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.feed .r{text-align:right;justify-content:flex-end}
+.feed .trow{min-height:58px;border-bottom:1px solid var(--line);transition:background .15s}
+.feed .trow:last-child{border-bottom:0}
+.feed .trow:hover{background:var(--surface-2)}
+.feed .coin{display:flex;align-items:center;gap:11px;min-width:0}
+.feed .coin .nm{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.feed .coin b{font-weight:500;font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.feed .coin small{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.feed .n{font-family:var(--mono);font-size:13.5px;white-space:nowrap}
+.feed .gp{display:flex;align-items:center;gap:10px;justify-content:flex-end}
+.feed .gp .bar{flex:1;max-width:90px}
+.feed .gp small{font-family:var(--mono);font-size:12px;color:var(--ink-2);width:40px;text-align:right}
+.feed .note{display:flex;justify-content:space-between;gap:12px;padding:10px 18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3);flex-wrap:wrap}
+
+/* live tape (NullSwap asset strip) */
+.tape{position:relative;overflow:hidden;border-block:1px solid var(--line);background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.tape .track{display:flex;gap:34px;width:max-content;padding:13px 0;animation:tape 60s linear infinite}
+.tape:hover .track{animation-play-state:paused}
+.tape .it{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:12.5px;color:var(--ink-2);white-space:nowrap}
+.tape .it .av{width:20px;height:20px;font-size:7px}
+.tape .it b{color:var(--ink);font-weight:500}
+@keyframes tape{to{transform:translateX(-50%)}}
+
+/* trades (live stream) */
+.trades{display:flex;flex-direction:column;font-family:var(--mono);font-size:12.5px}
+.trades .tr{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);animation:in .5s var(--ease)}
+.trades .tr:last-child{border-bottom:0}
+.trades .tr .s{font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.trades .tr .w{color:var(--ink-3);overflow:hidden;text-overflow:ellipsis}
+.trades .tr .t{color:var(--ink-3)}
+@keyframes in{from{opacity:0;transform:translateY(-4px)}}
+
+/* trust split + roadmap */
+.trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.trust .p{padding:24px}
+.trust ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.trust li{position:relative;padding-left:22px;color:var(--ink-2);font-size:14.5px}
+.trust li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--accent)}
+.trust .p.us li::before{border-color:var(--ink-3)}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.road .p{padding:20px;display:flex;flex-direction:column;gap:10px;min-height:170px}
+.road .p b{font-family:var(--head);font-weight:var(--h-w);font-stretch:var(--h-st);font-size:22px;letter-spacing:-.02em}
+.road .p span{font-size:13.5px;color:var(--ink-3)}
+.road .p .tag{align-self:flex-start;margin-top:auto}
+
+/* FIG blocks (Corpus) */
+.fig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(40px,5vw,72px);border-top:1px solid var(--line)}
+.fig svg{width:100%;height:auto;color:var(--ink-3)}
+.fig .cap{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--ink-3);margin-bottom:12px}
+.fig h3{font-size:clamp(26px,2.6vw,36px);margin-bottom:12px}
+.fig h3 .k{font-family:var(--mono);font-size:.5em;color:var(--accent);vertical-align:.5em;margin-right:8px;letter-spacing:0}
+.fig p{color:var(--ink-2);max-width:32em}
+.fig dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:20px 0;font-size:14.5px}
+.fig dt{font-family:var(--mono);font-size:12px;color:var(--ink-3);padding-top:2px}
+.fig dd{margin:0;color:var(--ink)}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;padding:22px 0;font-size:17px;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--mono);color:var(--ink-3);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--ink-2);max-width:46em}
+
+/* footer */
+.foot{padding-block:56px 40px;border-top:1px solid var(--line);margin-top:40px}
+.foot .row{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.foot .brand{display:flex;align-items:center;gap:10px;font-weight:500}
+.foot .brand svg{width:22px;height:22px}
+.foot nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:var(--ink-2)}
+.foot nav a:hover{color:var(--ink)}
+.foot .risk{margin-top:36px;font-size:12.5px;color:var(--ink-3);max-width:62em}
+.foot .giant{margin-top:48px;font-family:var(--head);font-weight:var(--h-w);font-stretch:var(--h-st);letter-spacing:-.05em;font-size:clamp(80px,17vw,260px);line-height:.8;color:var(--surface-2);user-select:none;white-space:nowrap;overflow:hidden}
+
+/* two columns */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.two.faqg{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:start}
+
+/* backgrounds */
+.dotgrid{background-image:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--ink) 16%,transparent) 1px,transparent 1.4px);background-size:22px 22px}
+.glow{position:absolute;pointer-events:none;border-radius:50%;filter:blur(90px);opacity:.5;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 45%,transparent),transparent 70%)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.cloud{position:absolute;pointer-events:none;background:radial-gradient(closest-side at 28% 66%,rgba(255,255,255,.62),transparent),radial-gradient(closest-side at 50% 44%,rgba(255,255,255,.7),transparent),radial-gradient(closest-side at 72% 60%,rgba(255,255,255,.55),transparent),radial-gradient(closest-side at 50% 72%,rgba(255,255,255,.4),transparent 90%);background-size:56% 70%,52% 80%,50% 66%,90% 46%;background-position:0 100%,50% 0,100% 90%,50% 100%;background-repeat:no-repeat;filter:blur(10px)}
+canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+
+/* floating pill nav */
+.pillnav{position:fixed;left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:4px;padding:6px;border:1px solid var(--line-2);border-radius:999px;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);white-space:nowrap}
+.pillnav.top{top:16px}.pillnav.bottom{bottom:18px}
+.pillnav .brand{display:flex;align-items:center;gap:9px;padding:0 12px 0 8px;font-weight:500;font-size:14.5px}
+.pillnav .brand svg{width:20px;height:20px}
+.pillnav .mk{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line-2);margin-right:6px}
+.pillnav .mk svg{width:18px;height:18px}
+.pillnav a.ln{padding:8px 12px;border-radius:999px;font-size:13.5px;color:var(--ink-2);transition:color .2s,background .2s}
+.pillnav a.ln:hover{color:var(--ink);background:var(--surface-2)}
+.pillnav .btn{margin-left:6px}
+
+/* ============ layout: frame (Halcyon) ============ */
+.l-frame{background:var(--sky-3)}
+.l-frame .sky{position:fixed;inset:0;z-index:0;background:radial-gradient(120% 70% at 50% -10%,var(--sky-1),transparent 60%),linear-gradient(180deg,var(--sky-2) 0%,var(--sky-3) 70%)}
+.l-frame .sky .cloud{opacity:.55}
+.l-frame main{position:relative;z-index:1;padding:10px 10px 110px;display:flex;flex-direction:column;gap:10px}
+.frame{position:relative;border-radius:14px;background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 6%,transparent);overflow:hidden;padding:clamp(28px,4vw,56px)}
+.frame.light{background:var(--light);color:var(--light-ink)}
+.frame.light .lede,.frame.light .muted{color:var(--light-2)}
+.frame.light .label{color:var(--light-2)}
+.frame .inner{max-width:var(--max);margin-inline:auto}
+.f-hero{min-height:calc(100svh - 20px);display:grid;grid-template-rows:auto 1fr auto;background:radial-gradient(90% 60% at 72% 8%,color-mix(in srgb,var(--accent) 9%,transparent),transparent 60%),linear-gradient(180deg,color-mix(in srgb,var(--surface) 70%,var(--bg)) 0%,var(--bg) 70%)}
+.f-hero .top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+.f-hero .meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.f-hero .clock{font-family:var(--mono);font-size:13px;color:var(--ink-2)}
+.f-hero .clock b{font-weight:500;color:var(--ink)}
+.f-hero .mid{position:relative;z-index:2;display:grid;place-items:center}
+.f-hero .mid svg{width:56px;height:56px;color:var(--ink)}
+.f-hero .side{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.f-hero .side .left{display:flex;flex-direction:column;gap:16px;max-width:520px}
+.f-hero .side .right{display:flex;flex-direction:column;gap:10px;align-items:flex-end;text-align:right;max-width:440px}
+.f-hero .kicker{font-family:var(--head);font-weight:var(--h-w);font-stretch:var(--h-st);font-size:clamp(22px,2.2vw,32px);letter-spacing:-.035em;line-height:1.05}
+.f-hero canvas.fx{top:auto;bottom:0;height:58%;z-index:1;opacity:.95;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.35) 30%,#000 62%);mask-image:linear-gradient(90deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.35) 30%,#000 62%)}
+.f-hero .side p,.f-hero .kicker{text-shadow:0 0 18px var(--bg),0 0 36px var(--bg)}
+.f-hero .cloud{z-index:1}
+
+/* ============ layout: split (Leyora / NullSwap / Shade) ============ */
+.s-hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
+.s-hero .bg{position:absolute;inset:0;z-index:0}
+.s-hero .bg .dotgrid{position:absolute;inset:0;-webkit-mask-image:radial-gradient(ellipse 80% 70% at 60% 40%,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse 80% 70% at 60% 40%,#000 30%,transparent 80%);opacity:.6}
+.s-hero .bg .horizon{position:absolute;left:-10%;right:-10%;bottom:-38vh;height:70vh;border-radius:50%;background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--sky-1) 30%,transparent),transparent 60%);filter:blur(10px)}
+.s-hero .grid{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center;padding-top:120px;padding-bottom:56px}
+.s-hero .copy{display:flex;flex-direction:column;gap:26px}
+.s-hero .ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.s-hero .stage{position:relative}
+.s-hero .stage{margin-top:44px}
+.s-hero .stage .float{position:absolute;right:-18px;top:-70px;width:min(250px,48%);z-index:3}
+.s-hero .stage .bigmark{display:grid;place-items:center;min-height:440px}
+.s-hero .stage .bigmark svg{width:min(360px,80%);height:auto;color:var(--accent)}
+.s-hero .tape{position:relative;z-index:2}
+
+/* ============ layout: shell (Corpus) ============ */
+.l-shell{--rail:64px;--topbar:56px}
+.rail{position:fixed;left:0;top:0;bottom:0;width:var(--rail);z-index:40;border-right:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 0}
+.rail .mk{display:grid;place-items:center;width:40px;height:40px;margin-bottom:14px}
+.rail .mk svg{width:24px;height:24px}
+.rail a{display:flex;flex-direction:column;align-items:center;gap:4px;width:52px;padding:8px 0;border-radius:10px;font-size:10px;color:var(--ink-3);transition:color .2s,background .2s}
+.rail a svg{width:18px;height:18px}
+.rail a:hover,.rail a.on{color:var(--ink);background:var(--surface)}
+.rail .bottom{margin-top:auto}
+.topbar{position:fixed;left:var(--rail);right:0;top:0;height:var(--topbar);z-index:39;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 18px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px)}
+.topbar .crumb{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--ink-3)}
+.topbar .crumb b{color:var(--ink);font-weight:500}
+.topbar .crumb i{font-style:normal;color:var(--faint)}
+.topbar .r{display:flex;align-items:center;gap:10px}
+.topbar .ca{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+.topbar .ca b{color:var(--ink-2);font-weight:400}
+.l-shell main{margin-left:var(--rail);padding-top:var(--topbar)}
+.sh-hero{position:relative;min-height:calc(100svh - var(--topbar));display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.sh-hero canvas.fx{z-index:0}
+.sh-hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 82%,transparent) 0%,transparent 55%),linear-gradient(0deg,var(--bg) 0%,transparent 35%)}
+.sh-hero .in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end;padding:0 clamp(20px,3vw,40px) 34px}
+.sh-hero .copy{display:flex;flex-direction:column;gap:20px;max-width:620px;padding-bottom:16px}
+.sh-hero .copy h1{font-size:clamp(40px,4.6vw,72px)}
+.sh-hero .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.sh-hero .btn{border-radius:8px}
+.sh-hero .live{justify-self:end;width:min(380px,100%)}
+.sh-hero .feats{position:relative;z-index:2;margin:0 clamp(20px,3vw,40px) 28px}
+.l-shell .wrap{max-width:1200px}
+
+/* responsive */
+@media (max-width:1000px){
+  .specs,.road{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feats a:nth-child(2){border-right:0}.feats a:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .s-hero .grid,.sh-hero .in,.steps,.proof,.tok,.trust,.fig,.two,.two.faqg{grid-template-columns:1fr}
+  .steps .side{position:static}
+  .s-hero .stage .float{right:8px}
+  .sh-hero .live{justify-self:start}
+}
+@media (max-width:720px){
+  body{font-size:14.5px}
+  .specs,.road,.cols3,.feats{grid-template-columns:1fr}
+  .feats a{border-right:0;border-bottom:1px solid var(--line)}
+  .feed .thead,.feed .trow{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr)}
+  .feed .hm{display:none}
+  .pillnav a.ln{display:none}
+  .pillnav{max-width:calc(100vw - 24px)}
+  .f-hero .top{flex-direction:column}
+  .f-hero .meta{justify-content:flex-start}
+  .f-hero .side .right{align-items:flex-start;text-align:left}
+  .f-hero{padding-bottom:104px}
+  .f-hero .cloud{display:none}
+  .f-hero canvas.fx{height:38%}
+  .f-hero .kicker{font-size:22px}
+  .l-shell{--rail:0px}
+  .rail{display:none}
+  .topbar .ca,.topbar .hide-m{display:none}
+  .sh-hero .in{padding-top:36px}
+  .s-hero .stage .float{display:none}
+  .s-hero .grid{padding-top:96px}
+  .head.row{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){.tape .track{animation:none}*{scroll-behavior:auto}}
+</style>
+<style>
+/* LEGION project CSS: only theme variables, no new colours */
+.lg-hero .bg canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lg-hero .lg-shade{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 70%,transparent) 0%,color-mix(in srgb,var(--bg) 35%,transparent) 38%,transparent 58%),linear-gradient(0deg,var(--bg) 0%,transparent 18%)}
+.lg-hero .grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,4.4vw,72px)}
+.lg-hero h1.display{font-size:clamp(40px,4.4vw,66px)}
+.lg-hero .copy{gap:24px}
+.lg-hero .paper{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink-3);letter-spacing:.02em}
+.lg-hero .paper::before{content:"";width:8px;height:8px;border:1px solid var(--ink-3);border-radius:2px}
+.lg-hero .window{background:color-mix(in srgb,var(--surface) 72%,transparent)}
+.lg-hero .stage .float{top:-84px;right:-22px;width:min(236px,48%)}
+.lg-sub{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.lg-fills{display:flex;flex-direction:column;min-height:310px}
+.fill{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);animation:in .6s var(--ease)}
+.fill .m{min-width:0;display:flex;flex-direction:column;gap:3px}
+.fill .l1{display:flex;align-items:baseline;gap:8px;min-width:0;white-space:nowrap}
+.fill .l1 b{font-weight:500;font-size:14px}
+.fill .l1 small{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis}
+.fill .why{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fill .r{display:flex;flex-direction:column;align-items:flex-end;gap:3px;font-family:var(--mono);font-size:12px;white-space:nowrap}
+.fill .r .who{color:var(--ink-3)}
+.fill .r .sd{font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.fill .r .sd.hold{color:var(--accent)}
+.lg-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+.lg-foot b{color:var(--ink);font-weight:500}
+.lg-lead{display:flex;align-items:baseline;gap:9px;font-size:14px;color:var(--ink-2)}
+.lg-lead b{font-family:var(--mono);font-weight:500;color:var(--accent);font-size:13px;letter-spacing:.06em}
+.lg-tape .it b{color:var(--ink);font-weight:500;min-width:2.2em}
+.lg-tape .it .nm{color:var(--ink-2)}
+.lg-tape .it.lead b,.lg-tape .it.lead .nm{color:var(--accent)}
+.lg-tape .it.cap{color:var(--ink-3);letter-spacing:.08em;text-transform:uppercase;font-size:11px}
+
+/* board */
+.sgm{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:999px}
+.sgm button{height:30px;padding:0 13px;border:0;border-radius:999px;background:transparent;font-size:13px;color:var(--ink-3)}
+.sgm button.on{background:var(--surface-2);color:var(--ink)}
+.bd{overflow:hidden}
+.bd-top{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bd-status{margin-left:auto;display:flex;align-items:center;gap:12px;font-size:12.5px;flex-wrap:wrap}
+.bd-scroll{overflow-x:auto}
+.bt{width:100%;border-collapse:collapse;min-width:760px}
+.bt th{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:400;text-align:right;padding:12px 18px;border-bottom:1px solid var(--line);white-space:nowrap}
+.bt td{padding:13px 18px;border-bottom:1px solid var(--line);text-align:right;font-family:var(--mono);font-size:13.5px;white-space:nowrap}
+.bt th:nth-child(-n+2),.bt td:nth-child(-n+2){text-align:left}
+.bt tr:last-child td{border-bottom:0}
+.bt tr.lead td{background:color-mix(in srgb,var(--accent) 6%,transparent)}
+.bt .rk{color:var(--ink-3);width:36px}
+.bt .nm{font-family:var(--sans);display:flex;align-items:center;gap:12px;font-size:14.5px;white-space:normal}
+.bt .nm b.k{font-family:var(--mono);color:var(--accent);font-weight:500;font-size:12.5px;min-width:2.8em}
+.bt .nm small{display:block;font-size:12px;color:var(--ink-3);margin-top:2px}
+.bt .pb{display:inline-flex;align-items:center;gap:10px;justify-content:flex-end}
+.bt .pb i{display:inline-block;height:4px;border-radius:3px;background:color-mix(in srgb,var(--up) 70%,transparent)}
+.bt .pb i.neg{background:color-mix(in srgb,var(--down) 70%,transparent)}
+.bd-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;border-top:1px solid var(--line);font-size:12.5px;flex-wrap:wrap}
+.fl{overflow:hidden}
+.fl-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.lg-two{align-items:stretch}
+.lg-specs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lg-specs .spec{min-height:150px}
+a.fill:hover{background:var(--surface-2)}
+.ch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.cc{padding:20px;display:flex;flex-direction:column;gap:10px;min-height:236px}
+.cc .k{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.06em}
+.cc b{font-family:var(--head);font-weight:var(--h-w);font-stretch:var(--h-st);font-size:19px;letter-spacing:-.02em;line-height:1.1}
+.cc p{font-size:13.5px;color:var(--ink-2)}
+.cc .v{margin-top:auto;font-family:var(--mono);font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line-2);padding-top:10px}
+.cc .pn{font-family:var(--mono);font-size:11.5px}
+@media (max-width:1000px){.ch{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.bt{min-width:600px}.bt .nm small{display:none}.bt td,.bt th{padding:12px 12px}.ch{grid-template-columns:1fr}.cc{min-height:0}.lg-specs .spec{min-height:118px;padding:16px}.bd-status{margin-left:0}}
+@media (max-width:1000px){.lg-hero .grid{grid-template-columns:1fr}.lg-hero .stage .float{right:8px}}
+@media (max-width:720px){
+  .lg-hero h1.display{font-size:clamp(34px,9.6vw,44px)}
+  .fill{padding:10px 12px;gap:10px}
+  .fill .why{font-size:11px}
+  .lg-fills{min-height:0}
+}
+</style>
+</head>
+<body class="l-split">
+
+<nav class="pillnav top" aria-label="Main">
+  <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4.5" r="1.9"/><circle cx="4" cy="9.5" r="1.9"/><circle cx="4" cy="14.5" r="1.9"/><circle cx="4" cy="19.5" r="1.9"/><circle cx="9.2" cy="7" r="1.9"/><circle cx="9.2" cy="12" r="1.9"/><circle cx="9.2" cy="17" r="1.9"/><circle cx="14.4" cy="9.5" r="1.9"/><circle cx="14.4" cy="14.5" r="1.9"/><circle cx="20" cy="12" r="2.7"/></svg> <span data-name></span></a>
+  <a class="ln" href="#board">Board</a>
+  <a class="ln" href="#cohorts">Cohorts</a>
+  <a class="ln" href="#how">How it works</a>
+  <a class="ln" href="#token" data-ticker>$TICKER</a>
+  <a class="ln" data-docs>Docs</a>
+  <a class="btn pri sm" data-buy>Buy on Montra</a>
+</nav>
+
+<main>
+  <!-- FIRST SCREEN: headline left, the legion's live fills on Montra right, cohort standings tape at the bottom.
+       Background: the legion as a swarm that splits into 10 cohort streams; the leading cohort is lit. -->
+  <section class="s-hero lg-hero" id="top">
+    <div class="bg" aria-hidden="true"><canvas id="swarm"></canvas><div class="lg-shade"></div><div class="horizon"></div><div class="grain"></div></div>
+    <div class="wrap grid">
+      <div class="copy">
+        <span class="label br">100 agents · 10 cohorts · every launch</span>
+        <h1 class="display">Watch them ape.<br><em>Copy the winner.</em></h1>
+        <p class="lede">100 AI agents in 10 cohorts paper-trade every new Montra launch on live prices. Every buy and sell comes with its reason, and the board shows which entry is actually making money right now.</p>
+        <div class="ctas"><a class="btn pri" href="#board">Watch the board</a><a class="btn" data-buy>Buy on Montra</a><span class="dot" data-dot></span></div>
+        <p class="paper mono">Paper trades on live Montra prices. No agent trades real HYPE.</p>
+        <div class="carow"><div class="t"><b data-ticker></b><span><button class="mini" data-copy-ca>Copy</button><a class="mini" data-explorer style="display:inline-flex;align-items:center">Explorer</a></span></div><code data-ca></code></div>
+      </div>
+      <div class="stage">
+        <div class="window" id="product-mod">
+          <div class="bar-t"><span class="who"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4.5" r="1.9"/><circle cx="4" cy="9.5" r="1.9"/><circle cx="4" cy="14.5" r="1.9"/><circle cx="4" cy="19.5" r="1.9"/><circle cx="9.2" cy="7" r="1.9"/><circle cx="9.2" cy="12" r="1.9"/><circle cx="9.2" cy="17" r="1.9"/><circle cx="14.4" cy="9.5" r="1.9"/><circle cx="14.4" cy="14.5" r="1.9"/><circle cx="20" cy="12" r="2.7"/></svg> Legion board</span></div>
+          <div class="lg-sub"><span class="tabs"><span class="on">Fills</span><span>Cohorts</span><span>Legionaries</span></span></div>
+          <div class="lg-fills" id="fills"></div>
+          <div class="lg-foot"><span class="tag dim" id="run-tag">Example run</span><span>Top legionary <b id="top-leg">LEG-III-07</b> <span class="up" id="top-leg-n">+6.2 HYPE</span></span></div>
+        </div>
+        <div class="window float" aria-hidden="true">
+          <div class="body" style="padding:14px 16px">
+            <div class="label" style="margin-bottom:9px" id="lead-label">Leading cohort · 24h</div>
+            <div class="lg-lead"><b id="lead-k">III</b><span id="lead-name">Volume Spike</span></div>
+            <div style="display:flex;align-items:baseline;gap:8px;margin-top:6px"><b class="mono up" style="font-size:28px;font-weight:500;letter-spacing:-.03em" id="lead-n">+18.4</b><span class="muted" style="font-size:13px">HYPE</span></div>
+            <div class="mono muted" style="font-size:11px;margin-top:4px" id="lead-sub">Graduation hit 14% · win 46%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tape lg-tape" id="cohort-tape"></div>
+  </section>
+  <!-- @fold -->
+
+  <!-- THE BOARD -->
+  <section class="sec wrap" id="board">
+    <div class="head row"><div style="display:flex;flex-direction:column;gap:16px"><span class="label pre">The board</span><h2 class="h2">Ten ways in. <span class="dim">One is paying right now.</span></h2></div><p class="lede">Every legionary starts with 10 HYPE on paper. The board ranks cohorts and legionaries on what their entries actually made on Montra.</p></div>
+    <div class="card bd">
+      <div class="bd-top">
+        <div class="sgm" role="tablist" id="bd-win"><button class="on" data-win="1h">1h</button><button data-win="24h">24h</button><button data-win="7d">7d</button></div>
+        <div class="sgm" role="tablist" id="bd-view"><button class="on" data-view="cohorts">Cohorts</button><button data-view="legion">Legionaries</button></div>
+        <span class="bd-status"><span class="dot" id="bd-dot">Loading</span><span id="bd-note" class="muted"></span></span>
+      </div>
+      <div class="bd-scroll"><table class="bt" id="bd-table"></table></div>
+      <div class="bd-foot"><span id="bd-foot-l" class="muted">Paper trades on live Montra prices.</span><button class="btn sm" id="bd-more" hidden>Show all 100</button></div>
+    </div>
+  </section>
+
+  <!-- RIGHT NOW: fills + live counts -->
+  <section class="sec wrap" style="padding-top:0" id="fills-sec">
+    <div class="two lg-two">
+      <div class="card fl">
+        <div class="fl-h"><span class="label pre">Latest fills</span><span class="tag dim" id="fl-tag">Example run</span></div>
+        <div id="fills-all"></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div class="specs lg-specs">
+          <div class="plate spec"><span class="cap">Launches seen · 24h</span><div class="n"><b id="st-l">–</b></div><div class="rule"></div><span class="cap">every new Montra launch</span></div>
+          <div class="plate spec"><span class="cap">On the tape now</span><div class="n"><b id="st-t">–</b></div><div class="rule"></div><span class="cap">followed trade by trade</span></div>
+          <div class="plate spec"><span class="cap">Open positions</span><div class="n"><b id="st-o">–</b></div><div class="rule"></div><span class="cap">across 100 legionaries</span></div>
+          <div class="plate spec"><span class="cap">Closed · 24h</span><div class="n"><b id="st-c">–</b></div><div class="rule"></div><span class="cap">paper trades settled</span></div>
+        </div>
+        <div class="card" style="padding:20px 22px">
+          <span class="label">How a fill is priced</span>
+          <p class="muted" style="font-size:14px;margin-top:12px">At the price of the Montra trade that triggered it, plus 0.5% slippage and the pool's fee on the way in and out. A First Block buy inside an anti-snipe window pays the anti-snipe fee that trade paid. No HYPE moves.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE TEN COHORTS -->
+  <section class="sec wrap" id="cohorts">
+    <div class="head row"><div style="display:flex;flex-direction:column;gap:16px"><span class="label pre">The cohorts</span><h2 class="h2">Ten rules. <span class="dim">A hundred variations.</span></h2></div><p class="lede">Each cohort runs one entry rule. Its ten legionaries run it with their own thresholds, take profit, stop loss and hold time, so you see which version of an idea holds up.</p></div>
+    <div class="ch" id="cohort-cards"></div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="sec wrap" id="how">
+    <div class="steps">
+      <div class="side">
+        <span class="label pre">How it works</span>
+        <h2 class="h2">The tape decides. <span class="dim">Not a narrator.</span></h2>
+        <p class="lede">No model guesses prices. The legion replays Montra's open trade tape and fills at the prices that actually printed.</p>
+        <div class="big">100<small>/ legionaries</small></div>
+      </div>
+      <ol>
+        <li data-n="01"><b>Every launch, on the tape</b><p>The legion reads every new Montra launch and, for its first two hours, the full trade tape from Montra's open API: price, size, fee and wallet of every trade.</p></li>
+        <li data-n="02"><b>Ten rules, a hundred variations</b><p>At each trade, every legionary checks its rule: first block, holder count, volume spike, first dip, graduation run, fee and anti-snipe, wallets that find runners, late growth, diamond hands, quick scalps.</p></li>
+        <li data-n="03"><b>Paper fills at real prices</b><p>A buy or sell fills at the price of the trade that triggered it, plus slippage and the pool's fee. Every fill gets its reason, written from the real numbers.</p></li>
+        <li data-n="04"><b>Ranked on what pays</b><p>PnL in HYPE, win rate, graduation hit and max drawdown over 1h, 24h and 7d. The legion runs on a schedule and writes one public board, so everyone sees the same numbers.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TOKEN -->
+  <section class="sec wrap" id="token">
+    <div class="head row"><div style="display:flex;flex-direction:column;gap:16px"><span class="label pre"><span data-ticker></span> on Montra</span><h2 class="h2">The token behind <span class="dim">the board.</span></h2></div><p class="lede">Every $LEGION trade pays 2%. Montra keeps 0.4%. The creator side pays for the server behind the agents and, once it ships, funds the Copy the cohort vault.</p></div>
+    <div class="tok">
+      <div class="plate p">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="label">Live from the pool</span><span class="dot" data-dot></span></div>
+        <div class="stats">
+          <div><small>Market cap</small><b data-stat="mcap"></b></div>
+          <div><small>Holders</small><b data-stat="holders"></b></div>
+          <div><small>Volume 24h</small><b data-stat="vol"></b></div>
+          <div><small>Fee</small><b data-stat="fee"></b></div>
+        </div>
+        <div class="grad"><div class="t"><span>Graduation</span><span data-stat="grad"></span></div><div class="bar"><i data-grad-bar style="width:0"></i></div></div>
+        <div class="carow" style="margin-top:20px;max-width:none"><div class="t"><b data-ticker></b><span><button class="mini" data-copy-ca>Copy</button><a class="mini" data-explorer style="display:inline-flex;align-items:center">Explorer</a></span></div><code data-ca></code></div>
+        <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><a class="btn pri" data-buy>Buy on Montra</a><a class="btn" data-x>Follow on X</a></div>
+      </div>
+      <div class="card p" data-split></div>
+    </div>
+  </section>
+
+  <!-- STATUS: available vs planned -->
+  <section class="sec wrap" id="roadmap" style="padding-top:0">
+    <div class="head row"><div style="display:flex;flex-direction:column;gap:14px"><span class="label pre">Status</span><h2 class="h2">What runs today. <span class="dim">What comes next.</span></h2></div><p class="lede">Nothing planned is sold as live.</p></div>
+    <div class="road">
+      <div class="card p"><b>The board</b><span>100 legionaries, 10 cohorts, ranked over 1h, 24h and 7d on PnL, win rate, graduation hit and drawdown.</span><span class="tag up">Available</span></div>
+      <div class="card p"><b>Fills with reasons</b><span>Every paper buy and sell, with the numbers that triggered it and a link to the token on Montra.</span><span class="tag up">Available</span></div>
+      <div class="card p"><b>Copy the cohort</b><span>A vault that follows the leading cohort with real HYPE, funded from the creator side of the fee.</span><span class="tag dim">Planned</span></div>
+      <div class="card p"><b>Posts on X</b><span>The best and the worst legionary post their day automatically, fills and all.</span><span class="tag dim">Planned</span></div>
+    </div>
+  </section>
+
+  <!-- PLAINLY -->
+  <section class="sec wrap" id="trust" style="padding-top:0">
+    <div class="head"><span class="label pre">Plainly</span><h2 class="h2">Paper, not promises.</h2></div>
+    <div class="trust">
+      <div class="card p"><span class="label">What you can check yourself</span><ul><li>Every fill links to its token on Montra and uses the price of a trade that really printed.</li><li>The engine and every rule are open on GitHub, with the parameters of all 100 legionaries.</li><li>The board is one public file. Every visitor sees the same numbers.</li></ul></div>
+      <div class="card p us"><span class="label">What v1 doesn't do yet</span><ul><li>No real trades. Price impact is modelled as 0.5% slippage, so big entries in thin pools would do worse.</li><li>Fills land with the next run, usually within 15 minutes, not tick by tick.</li><li>Holders are counted from the trade tape, so wallet-to-wallet transfers are missed.</li></ul></div>
+    </div>
+  </section>
+
+  <!-- MONTRA MARKET -->
+  <section class="sec wrap" id="market" style="padding-top:0">
+    <div class="head row"><div style="display:flex;flex-direction:column;gap:16px"><span class="label pre">Montra, live</span><h2 class="h2">What the legion <span class="dim">is watching.</span></h2></div><p class="lede">Thousands of launches a day, more than anyone can follow. The legion follows all of them.</p></div>
+    <div class="card feed">
+      <div class="fh"><div class="ft"><button class="on" data-feed-tab="new">New</button><button data-feed-tab="trending">Trending</button><button data-feed-tab="volume">Volume</button></div><span class="dot" data-dot></span></div>
+      <div data-feed data-n="10"></div>
+      <div class="note"><span data-mode-note></span><span>HYPE <b data-hype></b></span></div>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="faq" style="padding-top:0">
+    <div class="two faqg">
+      <div style="display:flex;flex-direction:column;gap:16px"><span class="label pre">Questions</span><h2 class="h2">Asked before you buy.</h2></div>
+      <div class="faq">
+        <details open><summary>Are these real trades?</summary><p>No. Every trade is a paper trade on live Montra prices: the legion fills at the price of a trade that really happened, plus slippage and fees, but no HYPE moves and no agent holds a wallet. That is the point: you see which entries pay without paying for the lesson.</p></details>
+        <details><summary>How does everyone see the same board?</summary><p>The legion runs on a schedule about every 15 minutes, on GitHub Actions. Each run reads Montra's open data, moves all 100 legionaries forward and writes one public board file. The site only reads that file.</p></details>
+        <details><summary>What is a graduation hit?</summary><p>Montra calls a token graduated when it reaches 16.8x its opening price. Graduation hit is the share of a legionary's buys in tokens that went on to reach 16.8x after the buy. PnL tells you who made money; graduation hit tells you who finds runners.</p></details>
+        <details><summary>Can I copy a cohort?</summary><p>Not yet. The Copy the cohort vault is planned: it would follow the leading cohort with real HYPE, funded from the creator side of the $LEGION fee. Until it ships, the board and the fills are the product.</p></details>
+        <details><summary><span>Where do I buy <span data-ticker></span>?</span></summary><p>On Montra, Elysium's launchpad. You need HYPE on Elysium: bridge it from HyperEVM, or bring it from another chain with Relay. The CA is posted here and on X at launch; check it before you buy, because other tokens with Legion in the name exist.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot wrap">
+    <div class="row">
+      <span class="brand"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4.5" r="1.9"/><circle cx="4" cy="9.5" r="1.9"/><circle cx="4" cy="14.5" r="1.9"/><circle cx="4" cy="19.5" r="1.9"/><circle cx="9.2" cy="7" r="1.9"/><circle cx="9.2" cy="12" r="1.9"/><circle cx="9.2" cy="17" r="1.9"/><circle cx="14.4" cy="9.5" r="1.9"/><circle cx="14.4" cy="14.5" r="1.9"/><circle cx="20" cy="12" r="2.7"/></svg> <span data-name></span></span>
+      <nav><a href="#board">Board</a><a href="#cohorts">Cohorts</a><a href="#how">How it works</a><a href="#token">Token</a><a data-docs>Docs</a><a href="https://github.com/buzzlightyear163/legion" target="_blank" rel="noopener">GitHub</a><a data-x>X</a><a data-buy>Montra</a></nav>
+    </div>
+    <p class="risk">LEGION is an independent project on Elysium. The legionaries trade on paper only: their results are simulations on live Montra prices, not trades anyone made, and past results say nothing about the next launch. Tokens on Montra trade in their own pool and can lose most or all of their value. Nothing here is financial advice.</p>
+    <div class="giant" aria-hidden="true">LEGION</div>
+  </footer>
+  <!-- /fold -->
+</main>
+
+<script>const CONFIG = {
+  name: "LEGION",
+  ticker: "LEGION",
+  ca: "",                 // Montra CA, fill in at launch
+  x: "",                  // https://x.com/<handle>
+  telegram: "",
+  docs: "docs.html",
+  feed: "new",            // trending | new
+  feedSize: 10,
+  board: "https://raw.githubusercontent.com/buzzlightyear163/legion/data/board.json",
+  fees: { tier: 2, route: "creator", rows: [["Runs the server behind the agents", 60], ["Funds the Copy the cohort vault (planned)", 40]] }
+};</script>
+<script>/* montrakit engine (mon.js) · live Montra data for Elysium project sites.
+   Reads CONFIG (top of the page). Data: Montra's public API (https://api.montramarkets.xyz, open CORS, no key).
+   Modes: live (CA set and found on Montra), preview (no CA yet: project numbers say "at launch", Montra market is live),
+   snap (API unreachable: labelled snapshot), loading. */
+const Mon = (() => {
+  const API = "https://api.montramarkets.xyz";
+  const C = Object.assign({ name: "", ticker: "", ca: "", x: "", telegram: "", docs: "docs.html", feed: "trending", feedSize: 10, stream: true, refresh: 30 }, typeof CONFIG !== "undefined" ? CONFIG : {});
+  C.ca = (C.ca || "").trim().toLowerCase();
+  const S = { mode: "loading", token: null, market: [], hype: null, trades: [], at: null, listeners: [] };
+
+  // Snapshot of the Montra market (trending, 30 Nov 2026), used only when the API can't be reached.
+  const SNAP_AT = "30 Nov 2026";
+  const SNAP = [["Leyora","Leyora",17810,262133,293,10000,"graduated","creator",20000],["shade.markets","SHADE",49464,150307,190,10000,"graduated","creator",30000],["HYDE","HYDE",75260,62487,119,10000,"graduated","wallet",10000],["Infinite Montra Glitch","IMG",35479,41609,99,5378,"graduating","splitter",50000],["Elisia","ELISIA",19304,24905,95,5404,"graduating","creator",20000],["Leveret","LVRT",12116,34963,50,3610,"new","creator",30000],["HIP-ID","ID",9651,34777,46,2875,"new","creator",20000],["Hyperborea","BOREA",6939,35714,39,1946,"new","wallet",20000],["Montra","MONTRA",24842145,1576953,9360,10000,"graduated","wallet",10000],["Corpus","CORPUS",181000,668500,452,10000,"graduated","creator",20000],["Halcyon Perps","HALCYON",11711,112038,66,10000,"graduated","creator",20000],["White Blob","Tofu",2808,288206,28,10000,"graduated","creator",10000]]
+    .map(([name, symbol, mc, vol, holders, bps, stage, kind, pips]) => ({ name, symbol, address: "", imageUrl: null, marketCapUsd: mc, volume24hUsd: vol, holders, graduation: { progressBps: bps, stage }, recipientKind: kind, totalFeePips: pips }));
+
+  // ---------- helpers ----------
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const num = n => { n = Number(n); if (!isFinite(n)) return "–"; const a = Math.abs(n); if (Number.isInteger(n) && a < 1000) return String(n); return a >= 1e9 ? (n / 1e9).toFixed(2) + "B" : a >= 1e6 ? (n / 1e6).toFixed(2) + "M" : a >= 1e3 ? (n / 1e3).toFixed(1) + "K" : a >= 1 ? n.toFixed(a >= 100 ? 0 : 1) : n.toPrecision(2); };
+  const usd = n => n == null || !isFinite(Number(n)) ? "–" : "$" + num(n);
+  const price = n => { n = Number(n); if (!isFinite(n) || n <= 0) return "–"; if (n >= 0.01) return "$" + n.toFixed(4); const z = Math.floor(-Math.log10(n)); return "$0.0" + "₀₁₂₃₄₅₆₇₈₉"[Math.min(9, z - 1)] + (n * 10 ** (z + 3)).toFixed(0); };
+  const pct = n => n == null || !isFinite(Number(n)) ? "–" : (n > 0 ? "+" : "") + Number(n).toFixed(1) + "%";
+  const age = ms => { if (!ms) return "–"; const s = Math.max(0, (Date.now() - ms) / 1000); return s < 60 ? Math.floor(s) + "s" : s < 3600 ? Math.floor(s / 60) + "m" : s < 86400 ? Math.floor(s / 3600) + "h" : Math.floor(s / 86400) + "d"; };
+  const short = a => a ? a.slice(0, 6) + "…" + a.slice(-4) : "";
+  const fee = p => p ? (p / 10000).toString().replace(/\.0+$/, "") + "%" : "–";
+  const ROUTE = { holders: "Pays holders", creator: "Pays the creator", splitter: "Split fees", wallet: "Pays a wallet" };
+  const route = k => ROUTE[k] || "–";
+  const gradPct = t => t && t.graduation ? Math.min(100, (t.graduation.progressBps || 0) / 100) : 0;
+  const av = t => { const lbl = esc(String(t.symbol || t.name || "?").replace(/^\$/, "").slice(0, 3).toUpperCase()); return t.imageUrl ? `<span class="av"><img src="${esc(t.imageUrl)}" alt="" loading="lazy" onerror="this.remove()">${lbl}</span>` : `<span class="av">${lbl}</span>`; };
+  const buyUrl = ca => ca ? `https://montramarkets.xyz/token/${ca.toLowerCase()}` : "https://montramarkets.xyz";
+  const explorerUrl = ca => `https://elysium.kinetiq.xyz/explorer/address/${ca}`;
+  // Montra tier split: protocol 0.4% on every tier, creator side gets the rest below the LP line.
+  const tierSplit = pips => { const total = pips / 10000; return { total, protocol: 0.4, creator: Math.max(0, +(total - 0.4).toFixed(2)) }; };
+
+  async function get(path, ms = 8000) {
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), ms);
+    try { const r = await fetch(API + path, { signal: ctl.signal, headers: { accept: "application/json" } }); if (!r.ok) throw new Error(r.status); return await r.json(); }
+    finally { clearTimeout(tm); }
+  }
+
+  // ---------- data ----------
+  async function load() {
+    const jobs = [get(`/api/tokens?sort=${encodeURIComponent(C.feed === "new" ? "new" : "trending")}&limit=${Math.max(C.feedSize, 12)}`).then(j => j.tokens || [])];
+    if (C.ca) jobs.push(get(`/api/tokens/${C.ca}`));
+    const [m, t] = await Promise.allSettled(jobs);
+    if (m.status === "fulfilled") { S.market = m.value; const q = S.market.find(x => x.quote && x.quote.symbol === "HYPE"); if (q) S.hype = q.quote.usd; }
+    if (t && t.status === "fulfilled" && t.value && t.value.address) { S.token = t.value; if (t.value.quote && t.value.quote.usd) S.hype = t.value.quote.usd; }
+    if (S.token) S.mode = "live";
+    else if (m.status === "fulfilled") S.mode = "preview";
+    else { S.mode = "snap"; S.market = SNAP; S.hype = 63.9; }
+    S.at = Date.now();
+  }
+  async function market(sort, limit = C.feedSize) {
+    if (S.mode === "snap") return SNAP.slice(0, limit);
+    try { const j = await get(`/api/tokens?sort=${encodeURIComponent(sort)}&limit=${limit}`); return j.tokens || []; } catch (e) { return SNAP.slice(0, limit); }
+  }
+  async function trades(limit = 12) {
+    if (!C.ca || S.mode !== "live") return [];
+    try { const j = await get(`/api/tokens/${C.ca}/trades?limit=${limit}`); return j.trades || []; } catch (e) { return []; }
+  }
+
+  // ---------- rendering pieces ----------
+  const FEED_HEAD = `<div class="thead"><span>Token</span><span class="r">Mkt cap</span><span class="r hm">Vol 24h</span><span class="r hm">Holders</span><span class="r">Graduation</span></div>`;
+  function feedRow(t) {
+    const g = gradPct(t), done = t.graduation && t.graduation.stage === "graduated";
+    const link = t.address ? `href="${buyUrl(t.address)}" target="_blank" rel="noopener"` : "";
+    return `<a class="trow" ${link}><span class="coin">${av(t)}<span class="nm"><b>${esc(t.name)}</b><small>$${esc(t.symbol)} · ${esc(route(t.recipientKind))}</small></span></span><span class="n r">${usd(t.marketCapUsd)}</span><span class="n r hm">${usd(t.volume24hUsd)}</span><span class="n r hm">${num(t.holders)}</span>${done ? `<span class="r" style="display:flex"><span class="tag up">Graduated</span></span>` : `<span class="gp"><span class="bar"><i style="width:${g}%"></i></span><small>${g.toFixed(0)}%</small></span>`}</a>`;
+  }
+  const feed = (list, n = C.feedSize) => FEED_HEAD + list.slice(0, n).map(feedRow).join("");
+  const tapeItem = t => `<span class="it">${av(t)}<b>$${esc(t.symbol)}</b>${usd(t.marketCapUsd)}<span class="${t.change24hPct < 0 ? "down" : "up"}">${t.change24hPct == null ? "" : pct(t.change24hPct)}</span></span>`;
+  const tape = list => { const h = list.slice(0, 16).map(tapeItem).join(""); return `<div class="track">${h}${h}</div>`; };
+  function tradeRow(t) {
+    const q = Number(t.quoteAmount) / 1e18, hype = S.hype || 0;
+    const tok = t.token && t.token !== C.ca ? S.market.find(m => m.address === t.token) : null;
+    const who = tok ? "$" + tok.symbol : t.token && t.token !== C.ca ? short(t.token) : short(t.sender);
+    return `<div class="tr"><span class="s ${t.isBuy ? "up" : "down"}">${t.isBuy ? "Buy" : "Sell"}</span><span class="w">${esc(who)}</span><span>${q >= 0.01 ? q.toFixed(2) : q.toPrecision(2)} HYPE${hype ? ` <span class="muted">${usd(q * hype)}</span>` : ""}</span><span class="t">${age(t.t)}</span></div>`;
+  }
+
+  // fee card: Montra tier split + what the project does with the creator side (CONFIG.fees)
+  function splitCard(el, S) {
+    const f = C.fees || {}, live = S.mode === "live" && S.token;
+    const pips = live ? S.token.totalFeePips : Math.round((f.tier || 2) * 10000);
+    const kind = live ? S.token.recipientKind : (f.route || "creator");
+    const sp = tierSplit(pips), rows = (f.rows || [["Buys back $TICKER", 100]]).map(([l, p]) => [l.replace("$TICKER", "$" + C.ticker), p]);
+    const seg = (l, v, w) => `<div class="seg"><span>${esc(l)}</span><b>${v}</b><div class="bar"><i style="width:${w}%"></i></div></div>`;
+    el.innerHTML = `<div class="label">Every trade pays ${sp.total}% · ${esc(route(kind))}</div><div class="split">${seg("Creator side, paid to " + (kind === "holders" ? "holders" : "the project"), sp.creator + "%", sp.creator / sp.total * 100)}${seg("Montra protocol (buys back MONTRA)", sp.protocol + "%", sp.protocol / sp.total * 100)}</div>` +
+      (kind === "holders" ? "" : `<div class="label" style="margin-top:22px">The creator side goes to</div><div class="split">${rows.map(([l, p]) => seg(l, p + "%", p)).join("")}</div>`);
+  }
+
+  // standard page wiring: feed + tabs, tape, fee card, trades panel. Call from the layout's render().
+  let tradesWired = false;
+  function page(S) {
+    $$("[data-feed]").forEach(el => { if (!el.dataset.sort || el.dataset.sort === (C.feed === "new" ? "new" : "trending")) el.innerHTML = feed(S.market, +(el.dataset.n || C.feedSize)); });
+    $$("[data-tape]").forEach(el => { if (!el.dataset.done) { el.innerHTML = tape(S.market); el.dataset.done = 1; } });
+    $$("[data-split]").forEach(el => splitCard(el, S));
+    $$("[data-feed-tab]").forEach(b => { if (b.dataset.wired) return; b.dataset.wired = 1; b.addEventListener("click", async () => { const box = b.closest(".feed"), out = $("[data-feed]", box); $$("[data-feed-tab]", box).forEach(x => x.classList.toggle("on", x === b)); out.dataset.sort = b.dataset.feedTab; out.style.opacity = .5; out.innerHTML = feed(await market(b.dataset.feedTab, +(out.dataset.n || C.feedSize)), +(out.dataset.n || C.feedSize)); out.style.opacity = 1; }); });
+    const box = $("[data-trades]");
+    if (box && !tradesWired && S.mode !== "loading") {
+      tradesWired = true;
+      const add = t => { box.insertAdjacentHTML("afterbegin", tradeRow(t)); while (box.children.length > (+box.dataset.n || 8)) box.lastElementChild.remove(); };
+      trades(+box.dataset.n || 8).then(list => { list.reverse().forEach(add); if (!box.children.length) box.innerHTML = `<div class="tr"><span class="s muted">·</span><span class="w">${S.mode === "snap" ? "Live trades show here when Montra can be reached" : "Waiting for the next trade on Montra…"}</span><span></span><span></span></div>`; });
+      let last = 0; // the global stream is busy: show at most about one trade a second
+      stream(t => { if (S.mode !== "live" && Date.now() - last < 900) return; last = Date.now(); const w = box.querySelector(".tr .s.muted"); if (w) w.parentElement.remove(); add(t); });
+    }
+  }
+
+  // ---------- fill the page ----------
+  function fill() {
+    const t = S.token, live = S.mode === "live";
+    $$("[data-name]").forEach(e => e.textContent = C.name);
+    $$("[data-ticker]").forEach(e => e.textContent = "$" + C.ticker);
+    $$("[data-ca]").forEach(e => e.textContent = C.ca || "CA posted here and on X at launch");
+    $$("[data-ca-short]").forEach(e => e.textContent = C.ca ? short(C.ca) : "at launch");
+    $$("[data-copy-ca]").forEach(e => { e.hidden = !C.ca; });
+    $$("[data-buy]").forEach(e => { e.href = buyUrl(C.ca); e.target = "_blank"; e.rel = "noopener"; });
+    $$("[data-explorer]").forEach(e => { if (C.ca) { e.href = explorerUrl(C.ca); e.target = "_blank"; e.rel = "noopener"; e.hidden = false; } else e.hidden = true; });
+    $$("[data-x]").forEach(e => { if (C.x) { e.href = C.x; e.target = "_blank"; e.rel = "noopener"; } else e.hidden = true; });
+    $$("[data-telegram]").forEach(e => { if (C.telegram) { e.href = C.telegram; e.target = "_blank"; e.rel = "noopener"; } else e.hidden = true; });
+    $$("[data-docs]").forEach(e => { e.href = C.docs + (e.dataset.docs ? "#" + e.dataset.docs : ""); });
+    const STAT = {
+      mcap: () => usd(t.marketCapUsd), price: () => price(t.priceUsd), holders: () => num(t.holders), vol: () => usd(t.volume24hUsd),
+      swaps: () => num(t.swaps), grad: () => t.graduation.stage === "graduated" ? "Graduated" : gradPct(t).toFixed(0) + "%",
+      fee: () => fee(t.totalFeePips), route: () => route(t.recipientKind), age: () => age(t.launchedAt),
+      paid: () => usd(Number((t.stats && t.stats.creatorFees) || 0) / 1e18 * (S.hype || 0)), rewards: () => usd(Number(t.rewardsReceived || 0) / 1e18 * (S.hype || 0))
+    };
+    $$("[data-stat]").forEach(e => { const k = e.dataset.stat; e.textContent = live && STAT[k] ? STAT[k]() : (e.dataset.empty || "at launch"); });
+    $$("[data-hype]").forEach(e => e.textContent = S.hype ? "$" + Number(S.hype).toFixed(2) : "–");
+    $$("[data-grad-bar]").forEach(e => e.style.width = (live ? gradPct(t) : 0) + "%");
+    const lamp = { live: ["live", "Live"], preview: ["prev", "Preview"], snap: ["off", "Snapshot"], loading: ["", "Loading"] }[S.mode];
+    $$("[data-dot]").forEach(e => { e.className = "dot " + lamp[0]; e.textContent = e.dataset.label ? e.dataset.label.replace("{mode}", lamp[1]) : lamp[1]; });
+    const note = { live: `Live from Montra · updated ${new Date(S.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`, preview: `$${C.ticker} goes live on Montra at launch · market data is live`, snap: `Snapshot of the Montra market, ${SNAP_AT} · live data could not be reached`, loading: "Loading Montra…" }[S.mode];
+    $$("[data-mode-note]").forEach(e => e.textContent = note);
+  }
+
+  function wire() {
+    $$("[data-copy-ca]").forEach(b => b.addEventListener("click", e => { e.preventDefault(); if (!C.ca) return; navigator.clipboard && navigator.clipboard.writeText(C.ca); const o = b.textContent; b.textContent = "Copied"; setTimeout(() => b.textContent = o, 1400); }));
+    $$("[data-clock]").forEach(el => { const tick = () => { const d = new Date(); el.innerHTML = `UTC <b>${String(d.getUTCHours()).padStart(2, "0")}${String(d.getUTCMinutes()).padStart(2, "0")}</b><span class="muted">${String(d.getUTCSeconds()).padStart(2, "0")}</span>`; }; tick(); setInterval(tick, 1000); });
+    $$("[data-index]").forEach(box => { const btns = $$("button", box), out = $(box.dataset.index); const pick = b => { btns.forEach(x => x.classList.toggle("on", x === b)); if (out) out.textContent = b.dataset.copy || ""; }; btns.forEach(b => { b.addEventListener("mouseenter", () => pick(b)); b.addEventListener("click", () => pick(b)); }); if (btns[0]) pick(btns[0]); });
+    $$("canvas[data-fx]").forEach(cv => FX[cv.dataset.fx] && FX[cv.dataset.fx](cv));
+    $$("svg[data-diagram]").forEach(diagram);
+  }
+
+  // line drawings for FIG blocks (Corpus): data-diagram="A,B,C,D" data-kind="line|orbit"
+  function diagram(svg) {
+    const L = svg.dataset.diagram.split(",").map(s => esc(s.trim())), kind = svg.dataset.kind || "line";
+    const W = 520, H = 300; svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("fill", "none");
+    const txt = (x, y, s, a = "middle") => `<text x="${x}" y="${y}" text-anchor="${a}" fill="currentColor" style="font:10.5px var(--mono);letter-spacing:.12em">${s}</text>`;
+    let g = "";
+    if (kind === "orbit") {
+      const cx = W / 2, cy = H / 2, r = 104;
+      g += `<circle cx="${cx}" cy="${cy}" r="${r}" stroke="currentColor" stroke-dasharray="2 5" opacity=".7"/><circle cx="${cx}" cy="${cy}" r="30" stroke="currentColor"/><circle cx="${cx}" cy="${cy}" r="4" fill="var(--accent)"/>` + txt(cx, cy + 50, L[0]);
+      L.slice(1).forEach((s, i, a) => { const t = -Math.PI / 2 + i * 2 * Math.PI / a.length, x = cx + r * Math.cos(t), y = cy + r * Math.sin(t); g += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="currentColor" opacity=".35"/><circle cx="${x}" cy="${y}" r="9" fill="var(--bg)" stroke="currentColor"/>` + txt(x + (Math.cos(t) > .3 ? 16 : Math.cos(t) < -.3 ? -16 : 0), y + (Math.abs(Math.cos(t)) <= .3 ? (Math.sin(t) < 0 ? -18 : 26) : 4), s, Math.cos(t) > .3 ? "start" : Math.cos(t) < -.3 ? "end" : "middle"); });
+    } else {
+      const n = L.length, y = H / 2, x0 = 50, dx = (W - 100) / Math.max(1, n - 1);
+      g += `<line x1="${x0}" y1="${y}" x2="${W - 50}" y2="${y}" stroke="currentColor" opacity=".45"/>`;
+      L.forEach((s, i) => { const x = x0 + i * dx, last = i === n - 1; g += `<circle cx="${x}" cy="${y}" r="${last ? 14 : 10}" fill="var(--bg)" stroke="${last ? "var(--accent)" : "currentColor"}"/>${last ? `<circle cx="${x}" cy="${y}" r="4" fill="var(--accent)"/>` : ""}` + txt(x, y + (i % 2 ? -30 : 38), s); if (i < n - 1) g += `<path d="M${x + dx / 2 - 4} ${y - 4}l5 4-5 4" stroke="currentColor" opacity=".6"/>`; });
+      g += `<rect x="${x0 - 30}" y="${y - 78}" width="${W - 40}" height="156" rx="14" stroke="currentColor" stroke-dasharray="2 6" opacity=".35"/>`;
+    }
+    svg.innerHTML = g;
+  }
+
+  // live trade stream (SSE). Global stream before launch, the token's own after.
+  function stream(onTrade) {
+    if (!C.stream || S.mode === "snap" || !window.EventSource) return null;
+    const url = API + (C.ca && S.mode === "live" ? `/api/tokens/${C.ca}/stream` : "/api/stream");
+    try { const es = new EventSource(url); es.addEventListener("trade", ev => { try { const t = JSON.parse(ev.data); S.trades.unshift(t); S.trades = S.trades.slice(0, 40); onTrade && onTrade(t); } catch (e) {} }); return es; } catch (e) { return null; }
+  }
+
+  // ---------- canvas effects ----------
+  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  function sized(cv) { const r = cv.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1); cv.width = Math.max(1, r.width * d); cv.height = Math.max(1, r.height * d); const x = cv.getContext("2d"); x.setTransform(d, 0, 0, d, 0, 0); return [x, r.width, r.height]; }
+  function seeded(seed) { let s = 0; for (const ch of String(seed)) s = (s * 31 + ch.charCodeAt(0)) >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+  const FX = {
+    // dot-matrix area chart (Halcyon). data-seed changes the shape; data-rise="1" makes it climb to the right.
+    dots(cv) {
+      let x, w, h, cols = [], t0 = performance.now();
+      const ink = css("--ink"), acc = css("--accent"), step = +(cv.dataset.step || 9), rise = cv.dataset.rise !== "0";
+      const build = () => { [x, w, h] = sized(cv); const rnd = seeded(cv.dataset.seed || C.name || "montra"); const n = Math.ceil(w / step) + 2; let v = .35; cols = []; for (let i = 0; i < n; i++) { v += (rnd() - .5) * .09 + (rise ? .0035 : 0); v = Math.max(.12, Math.min(.92, v)); cols.push(v); } };
+      const draw = now => {
+        const ph = (now - t0) / 1000; x.clearRect(0, 0, w, h);
+        for (let i = 0; i < cols.length; i++) {
+          const hh = (cols[i] + Math.sin(ph * .6 + i * .12) * .025) * h, top = h - hh;
+          for (let y = h - step / 2; y > top; y -= step) {
+            const k = 1 - (y - top) / Math.max(1, hh); const a = .12 + .7 * Math.pow(k, 2.2);
+            x.globalAlpha = a; x.fillStyle = (i * 7 + Math.floor(y)) % 97 === 0 ? acc : ink;
+            x.beginPath(); x.arc(i * step, y, step * .28, 0, 6.283); x.fill();
+          }
+        }
+        x.globalAlpha = 1; if (!still) requestAnimationFrame(draw);
+      };
+      const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      build(); addEventListener("resize", () => { build(); if (still) draw(performance.now()); }); requestAnimationFrame(draw);
+    },
+    // particle wave over a planet horizon (Corpus)
+    flock(cv) {
+      let x, w, h, P = [], t0 = performance.now() - 9000; // start mid-flight so the wave is full at once
+      const ink = css("--ink"), acc = css("--accent"), sky = css("--sky-1");
+      const build = () => { [x, w, h] = sized(cv); const rnd = seeded(cv.dataset.seed || C.name || "montra"); P = []; const n = Math.min(5200, Math.floor(w * h / 190)); for (let i = 0; i < n; i++) { const o = (rnd() + rnd() + rnd()) / 3 - .5; P.push({ u: rnd(), o, s: rnd() * 1.5 + .5, b: rnd() }); } };
+      const draw = now => {
+        const ph = (now - t0) / 1000; x.clearRect(0, 0, w, h);
+        const cy = h * 1.55, R = h * .92, cx = w * .55; // horizon arc
+        const g = x.createRadialGradient(cx, cy, R * .98, cx, cy, R * 1.18); g.addColorStop(0, "rgba(0,0,0,0)"); g.addColorStop(.06, sky); g.addColorStop(.16, "rgba(0,0,0,0)");
+        x.fillStyle = g; x.globalAlpha = .55; x.fillRect(0, 0, w, h); x.globalAlpha = 1;
+        x.strokeStyle = sky; x.lineWidth = 1.2; x.globalAlpha = .9; x.beginPath(); x.arc(cx, cy, R, Math.PI * 1.08, Math.PI * 1.92); x.stroke(); x.globalAlpha = 1;
+        for (const p of P) {
+          const u = (p.u + ph * .012 * (0.6 + p.s * .3)) % 1;
+          const px = w * (.05 + u * 1.0), base = h * (.82 - u * .62), wave = Math.sin(u * 7 + ph * .5) * h * .09;
+          const spread = (h * .06 + u * h * .22) * p.o * 2;
+          const py = base + wave + spread;
+          x.globalAlpha = (.3 + p.b * .7) * Math.min(1, u * 3) * Math.pow(Math.max(0, 1 - Math.abs(p.o) * 2), 1.3);
+          x.fillStyle = p.b > .93 ? acc : ink;
+          x.fillRect(px, py, p.s, p.s);
+        }
+        x.globalAlpha = 1; if (!still) requestAnimationFrame(draw);
+      };
+      const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      build(); addEventListener("resize", () => { build(); if (still) draw(performance.now()); }); requestAnimationFrame(draw);
+    }
+  };
+
+  async function start(render) {
+    wire(); fill();
+    try { await load(); } catch (e) { S.mode = "snap"; S.market = SNAP; }
+    fill(); render && render(S);
+    if (S.mode !== "snap") setInterval(async () => { try { await load(); fill(); render && render(S); } catch (e) {} }, C.refresh * 1000);
+  }
+
+  return { C, S, API, start, page, load, market, trades, stream, fill, feed, feedRow, tape, tradeRow, splitCard, av, num, usd, price, pct, age, short, fee, route, tierSplit, gradPct, buyUrl, explorerUrl, esc, FX, SNAP_AT };
+})();
+</script>
+<script>
+/* ---------- LEGION: the board, the fills, the cohorts, the swarm ---------- */
+const ROMAN = ["I","II","III","IV","V","VI","VII","VIII","IX","X"];
+const COHORTS = ["First Block","Holder Count","Volume Spike","Dip Buyer","Graduation Run","Fee Reader","Wallet Follower","Late Entry","Diamond","Scalper"];
+// rule and what differs between its ten legionaries (mirrors engine/core.cjs)
+const INFO = [
+  ["Buys one of the first five buys, inside the first 20 to 45 seconds.", "Buy no. 1–5 · TP 30–120% · SL 35–55% · out within 20–65m"],
+  ["Buys when the launch crosses a holder count.", "25 to 100 holders · TP 40–120% · SL 25–40% · 2–5h"],
+  ["Buys when 5-minute volume jumps against the 5 minutes before.", "2x to 4x volume · 6–10 trades · TP 25–60% · 1–3h"],
+  ["Buys the first dip after a run.", "Run +80–200% · dip −30–40% · TP 30–60% · SL 25%"],
+  ["Buys on the way to graduation.", "50–80% progress · half sell at graduation · SL 20–30% · 6h"],
+  ["Only low fees with anti-snipe on, after the window closes.", "Fee 1–2% · anti-snipe 5 s–1 min · 10–30 holders · 3h"],
+  ["Copies the wallets with the best Montra record.", "Top 5–50 scouted wallets · TP 50–100% · SL 30% · 3h"],
+  ["Only launches older than 6 hours that still grow.", "6–10h old · holders +10–30% · TP 30–60% · 12h"],
+  ["Holds to graduation or a deep stop. Nothing else.", "Bought at 10–30 holders · out at 16.8x or −70–85% · 72h"],
+  ["In and out within minutes on a run of buys.", "3–5 buys in a row · TP 8–15% · SL 8–12% · 2–6m"]
+];
+// Example run: shown until the live board has fills, and whenever it can't be reached. Labelled "Example run" on the page.
+const EX = {
+  leader: 2, top: [27, "+6.2 HYPE"], lead: { n: "+18.4", grad: 14, win: 46 },
+  board: [[-3.1,.38,.04,.22,212],[4.8,.51,.09,.14,96],[18.4,.46,.14,.09,141],[2.2,.44,.06,.17,58],[9.7,.49,.21,.12,44],[1.4,.53,.05,.08,37],[6.9,.47,.11,.13,61],[-0.8,.41,.03,.1,22],[-7.6,.29,.18,.31,40],[3.3,.58,.02,.05,388]],
+  fills: [
+    ["KESTREL","LEG-II-04","b","1.0 HYPE","Crossed 40 holders · 6m after launch · fee 2%",3],
+    ["LANTERN","LEG-I-02","b","0.5 HYPE","Took the 2nd buy, 4s after launch · fee 3%",1],
+    ["ONYX","LEG-III-07","b","1.5 HYPE","5m volume 4.1x · 22 trades in 5m · 112 holders",14],
+    ["PIVOT","LEG-V-03","b","1.0 HYPE","Bought at 64% to graduation · 260 holders",38],
+    ["MARBLE","LEG-X-09","s","+11.2%","Take profit 10% hit · held 3m",22],
+    ["GRAVEL","LEG-IV-05","b","0.8 HYPE","First −31% dip after a +142% run",9],
+    ["CINDER","LEG-VIII-01","b","1.0 HYPE","6.2h old · holders +22% in 50m · still growing",371],
+    ["TIDEPOOL","LEG-VI-06","b","0.6 HYPE","Fee 1% · anti-snipe 30 s on · 19 holders",4],
+    ["KESTREL","LEG-II-04","s","−24.0%","Stop loss −24% hit · held 9m",12],
+    ["HELM","LEG-VII-08","b","0.7 HYPE","Copied 0x7a3f…91c2 · 11 of 14 early buys ran 2x",2],
+    ["PIVOT","LEG-V-03","s","+62.5%","Sold at graduation, 16.8x open",51],
+    ["ONYX","LEG-IX-02","b","0.9 HYPE","Bought at 20 holders · holding to graduation or −78%",31]
+  ]
+};
+const esc = Mon.esc;
+const $id = id => document.getElementById(id) || document.createElement("div");
+const agentId = i => `LEG-${ROMAN[Math.floor(i / 10)]}-${String(i % 10 + 1).padStart(2, "0")}`;
+const signed = (x, d = 2) => (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x).toFixed(d);
+const pc = x => x == null ? "–" : Math.round(x * 100) + "%";
+
+let B = null; // the live board (board.json), or null
+async function loadBoard() {
+  try {
+    const ctl = new AbortController(); setTimeout(() => ctl.abort(), 8000);
+    const r = await fetch(CONFIG.board + "?t=" + Math.floor(Date.now() / 60000), { signal: ctl.signal, cache: "no-store" });
+    if (r.ok) { const j = await r.json(); if (j && j.windows) B = j; }
+  } catch (e) {}
+}
+const live = () => !!(B && B.runs > 0);
+const liveFills = () => !!(B && B.fills && B.fills.length >= 3);
+
+// ---------- fills ----------
+function fillHTML({ sym, img, ca, who, k, v, why, ago }) {
+  const cls = k === "b" ? "up" : String(v).startsWith("−") || (typeof v === "number" && v < 0) ? "down" : "up";
+  const sd = k === "b" ? "Buy " + (typeof v === "number" ? v.toFixed(2) + " HYPE" : v) : "Sell " + (typeof v === "number" ? signed(v * 100, 1) + "%" : v);
+  const tag = ca ? `a href="${Mon.buyUrl(ca)}" target="_blank" rel="noopener"` : "div";
+  const av = img ? `<span class="av"><img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">${esc(sym.slice(0, 3))}</span>` : `<span class="av">${esc(sym.slice(0, 3))}</span>`;
+  return `<${tag} class="fill">${av}<span class="m"><span class="l1"><b>$${esc(sym)}</b><small>${esc(ago)}</small></span><span class="why">${esc(why)}</span></span><span class="r"><span class="who">${esc(who)}</span><span class="sd ${cls}">${esc(sd)}</span></span></${tag.split(" ")[0]}>`;
+}
+const fromBoard = f => ({ sym: f.s, img: f.img, ca: f.ca, who: agentId(f.a), k: f.k, v: f.v, why: f.why, ago: Mon.age(f.t) + " ago · " + COHORTS[Math.floor(f.a / 10)] });
+const fromEx = f => ({ sym: f[0], who: f[1], k: f[2], v: f[3], why: f[4], ago: f[5] + "m ago · " + COHORTS[ROMAN.indexOf(f[1].split("-")[1])] });
+
+let exTimer = null, lastTop = null;
+function renderFills() {
+  const hero = $id("fills"), all = $id("fills-all");
+  const n = innerWidth < 720 ? 4 : 5;
+  if (liveFills()) {
+    if (exTimer) { clearInterval(exTimer); exTimer = null; }
+    const rows = B.fills.map(fromBoard);
+    const top = B.fills[0].t + ":" + B.fills[0].a;
+    if (top !== lastTop) { hero.innerHTML = rows.slice(0, n).map(fillHTML).join(""); all.innerHTML = rows.slice(0, 12).map(fillHTML).join(""); lastTop = top; }
+    return;
+  }
+  if (hero.dataset.ex) return;
+  hero.dataset.ex = 1;
+  const rows = EX.fills.map(fromEx);
+  hero.innerHTML = rows.slice(0, n).map(fillHTML).join("");
+  all.innerHTML = rows.slice(0, 10).map(fillHTML).join("");
+  let i = n;
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) exTimer = setInterval(() => {
+    hero.insertAdjacentHTML("afterbegin", fillHTML(rows[i++ % rows.length]));
+    while (hero.children.length > n) hero.lastElementChild.remove();
+  }, 2600);
+}
+
+// ---------- hero: leading cohort, top legionary, cohort tape ----------
+function heroStats() {
+  const tape = $id("cohort-tape");
+  let rows, lead, top, label, sub, topN, runTag;
+  if (live()) {
+    const w = B.windows["24h"]; rows = w.cohorts.map(c => [c[0], c[2]]); lead = w.lead; top = w.top;
+    const L = w.cohorts[lead]; topN = signed(w.agents[top][0]) + " HYPE";
+    label = w.full ? "Leading cohort · 24h" : "Leading cohort · since start";
+    sub = `Graduation hit ${pc(L[2])} · win ${pc(L[1])}`;
+    $id("lead-n").textContent = signed(L[0], 1);
+    $id("lead-n").className = "mono " + (L[0] < 0 ? "down" : "up");
+    runTag = `Paper · updated ${Mon.age(B.at)} ago`;
+  } else {
+    rows = EX.board.map(c => [c[0], c[2]]); lead = EX.leader; top = EX.top[0]; topN = EX.top[1];
+    label = "Leading cohort · 24h"; sub = `Graduation hit ${EX.lead.grad}% · win ${EX.lead.win}%`;
+    $id("lead-n").textContent = EX.lead.n;
+    runTag = "Example run";
+  }
+  $id("run-tag").textContent = liveFills() ? runTag : "Example run";
+  $id("fl-tag").textContent = liveFills() ? runTag : "Example run";
+  $id("lead-label").textContent = label;
+  $id("lead-k").textContent = ROMAN[lead];
+  $id("lead-name").textContent = COHORTS[lead];
+  $id("lead-sub").textContent = sub;
+  $id("top-leg").textContent = agentId(top);
+  $id("top-leg-n").textContent = topN;
+  const cap = live() ? "Cohorts · 24h" : "Cohorts · 24h · example run";
+  const key = cap + rows.map(r => r[0]).join();
+  if (tape.dataset.key !== key) {
+    tape.dataset.key = key;
+    const items = rows.map(([pnl, grad], k) => `<span class="it${k === lead ? " lead" : ""}"><b>${ROMAN[k]}</b><span class="nm">${COHORTS[k]}</span><span class="${pnl < 0 ? "down" : "up"}">${signed(pnl, 1)} HYPE</span><span class="muted">grad ${pc(grad)}</span></span>`).join("");
+    const h = `<span class="it cap">${esc(cap)}</span>` + items;
+    tape.innerHTML = `<div class="track">${h}${h}</div>`;
+  }
+  swarm.leader = lead;
+  if (live()) { const s = B.stats; $id("st-l").textContent = Mon.num(s.launches24); $id("st-t").textContent = Mon.num(s.taped); $id("st-o").textContent = Mon.num(s.open); $id("st-c").textContent = Mon.num(s.closed24); }
+}
+
+// ---------- the board ----------
+const BD = { win: "1h", view: "cohorts", all: false };
+function exampleAgents() { // deterministic spread around each example cohort, for the example board only
+  const out = []; let s = 11; const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+  EX.board.forEach(c => { for (let j = 0; j < 10; j++) out.push([+(c[0] / 10 + (rnd() - .5) * 2.4).toFixed(2), Math.min(.9, Math.max(.1, c[1] + (rnd() - .5) * .2)), Math.max(0, c[2] + (rnd() - .5) * .08), Math.max(.01, c[3] + (rnd() - .5) * .1), Math.round(c[4] / 10 + rnd() * 6)]); });
+  return out;
+}
+function renderBoard() {
+  const tb = $id("bd-table"), more = $id("bd-more");
+  const isLive = live(), w = isLive ? B.windows[BD.win] : null;
+  const dot = $id("bd-dot"), note = $id("bd-note");
+  if (isLive) {
+    const fresh = Date.now() - B.at < 45 * 60e3;
+    dot.className = "dot " + (fresh ? "live" : "off"); dot.textContent = fresh ? "Live" : "Stale";
+    note.textContent = `Run ${B.runs} · updated ${Mon.age(B.at)} ago` + (w.full ? "" : ` · board started ${Mon.age(B.since)} ago`);
+  } else { dot.className = "dot prev"; dot.textContent = "Example run"; note.textContent = "The live board loads from the legion's last run"; }
+  const pnlCell = (v, max) => `<span class="pb"><i class="${v < 0 ? "neg" : ""}" style="width:${Math.max(2, Math.abs(v) / (max || 1) * 64)}px"></i><span class="${v < 0 ? "down" : v > 0 ? "up" : ""}">${signed(v)}</span></span>`;
+  if (BD.view === "cohorts") {
+    const rows = isLive ? w.cohorts : EX.board.map(c => [c[0], c[1], c[2], c[3], c[4]]);
+    const lead = isLive ? w.lead : EX.leader, max = Math.max(...rows.map(r => Math.abs(r[0])));
+    const order = rows.map((r, i) => i).sort((a, b) => rows[b][0] - rows[a][0]);
+    tb.innerHTML = `<thead><tr><th>#</th><th>Cohort</th><th>PnL · HYPE</th><th>Win rate</th><th>Graduation hit</th><th>Max drawdown</th><th>Trades</th></tr></thead><tbody>` +
+      order.map((i, r) => { const c = rows[i]; return `<tr class="${i === lead ? "lead" : ""}"><td class="rk">${r + 1}</td><td><span class="nm"><b class="k">${ROMAN[i]}</b><span>${COHORTS[i]}<small>${esc(INFO[i][0])}</small></span></span></td><td>${pnlCell(c[0], max)}</td><td>${pc(c[1])}</td><td>${pc(c[2])}</td><td>${c[3] ? "−" + pc(c[3]) : "0%"}</td><td>${c[4]}</td></tr>`; }).join("") + "</tbody>";
+    more.hidden = true;
+  } else {
+    const rows = isLive ? w.agents : exampleAgents(), max = Math.max(...rows.map(r => Math.abs(r[0])));
+    const order = rows.map((r, i) => i).sort((a, b) => rows[b][0] - rows[a][0]).slice(0, BD.all ? 100 : 15);
+    tb.innerHTML = `<thead><tr><th>#</th><th>Legionary</th><th>PnL · HYPE</th><th>Win rate</th><th>Graduation hit</th><th>Max drawdown</th><th>Trades</th></tr></thead><tbody>` +
+      order.map((i, r) => { const c = rows[i]; return `<tr><td class="rk">${r + 1}</td><td><span class="nm"><b class="k">${ROMAN[Math.floor(i / 10)]}</b><span class="mono">${agentId(i)}<small style="font-family:var(--sans)">${COHORTS[Math.floor(i / 10)]}</small></span></span></td><td>${pnlCell(c[0], max)}</td><td>${pc(c[1])}</td><td>${pc(c[2])}</td><td>${c[3] ? "−" + pc(c[3]) : "0%"}</td><td>${c[4]}</td></tr>`; }).join("") + "</tbody>";
+    more.hidden = false; more.textContent = BD.all ? "Show top 15" : "Show all 100";
+  }
+}
+function wireBoard() {
+  document.querySelectorAll("#bd-win button").forEach(b => b.addEventListener("click", () => { BD.win = b.dataset.win; document.querySelectorAll("#bd-win button").forEach(x => x.classList.toggle("on", x === b)); renderBoard(); }));
+  document.querySelectorAll("#bd-view button").forEach(b => b.addEventListener("click", () => { BD.view = b.dataset.view; document.querySelectorAll("#bd-view button").forEach(x => x.classList.toggle("on", x === b)); renderBoard(); }));
+  $id("bd-more").addEventListener("click", () => { BD.all = !BD.all; renderBoard(); });
+}
+
+// ---------- cohort cards ----------
+function renderCohorts() {
+  const box = $id("cohort-cards"), w = live() ? B.windows["24h"] : null;
+  box.innerHTML = COHORTS.map((n, i) => {
+    const pn = w ? w.cohorts[i][0] : EX.board[i][0];
+    return `<div class="card cc"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="k">${ROMAN[i]}</span><span class="pn ${pn < 0 ? "down" : "up"}">${signed(pn, 1)} HYPE <span class="muted">24h${w ? "" : " · ex."}</span></span></div><b>${n}</b><p>${esc(INFO[i][0])}</p><span class="v">${esc(INFO[i][1])}</span></div>`;
+  }).join("");
+}
+
+// The legion: one swarm that splits into 10 cohort streams, the leading cohort lit in the accent colour.
+function swarm(cv) {
+  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const ink = css("--ink"), acc = css("--accent"), faint = css("--faint"), mono = css("--mono");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let x, w, h, P = [], t0 = performance.now() - 30000;
+  function build() {
+    const r = cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1);
+    w = r.width; h = r.height; cv.width = Math.max(1, w * d); cv.height = Math.max(1, h * d);
+    x = cv.getContext("2d"); x.setTransform(d, 0, 0, d, 0, 0);
+    let s = 1337; const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+    P = []; const n = Math.min(4600, Math.floor(w * h / 200));
+    for (let i = 0; i < n; i++) P.push({ k: i % 10, u: rnd(), o: (rnd() + rnd() + rnd()) / 3 - .5, sp: .6 + rnd() * .7, sz: rnd() * 1.4 + .6, b: rnd() });
+  }
+  const geo = () => w < 720 ? { y0: 720 / h, s: .3, top: 600 / h, gap: 11 / h, a: .8, lab: false } : { y0: .84, s: .36, top: .2, gap: .066, a: 1, lab: true };
+  function draw(now) {
+    const ph = (now - t0) / 1000, G = geo(), L = swarm.leader ?? 2;
+    x.clearRect(0, 0, w, h);
+    for (const p of P) {
+      const u = (p.u + ph * .016 * p.sp) % 1, px = w * (-.04 + u * 1.08);
+      const t = Math.max(0, Math.min(1, (u - G.s) / (1 - G.s))), e = t * t * (3 - 2 * t);
+      const ty = G.top + p.k * G.gap;
+      const wave = Math.sin(u * 6 + ph * .4 + p.k * .35) * .022 * (1 - e * .75);
+      const spread = (.07 * (1 - e) + .009 * e) * p.o * 2;
+      const py = h * (G.y0 + (ty - G.y0) * e + wave + spread);
+      const lead = p.k === L && e > .12;
+      x.globalAlpha = G.a * (lead ? .65 + p.b * .35 : (.16 + p.b * .5) * (1 + .6 * e)) * Math.min(1, u * 5) * Math.min(1, (1 - u) * 8) * Math.pow(Math.max(0, 1 - Math.abs(p.o) * 2), 1.2);
+      x.fillStyle = lead ? acc : ink;
+      x.fillRect(px, py, p.sz, p.sz);
+    }
+    x.globalAlpha = 1; x.font = `500 10.5px ${mono}`; x.textAlign = "right";
+    if (G.lab) for (let k = 0; k < 10; k++) { x.fillStyle = k === L ? acc : faint; x.fillText(ROMAN[k], w - 12, h * (G.top + k * G.gap) + 4); }
+    if (!still) requestAnimationFrame(draw);
+  }
+  build(); addEventListener("resize", () => { build(); if (still) draw(performance.now()); });
+  requestAnimationFrame(draw);
+}
+
+function renderAll() { renderFills(); heroStats(); renderBoard(); renderCohorts(); }
+swarm($id("swarm"));
+wireBoard();
+renderAll();
+loadBoard().then(renderAll);
+setInterval(() => loadBoard().then(renderAll), 120e3);
+Mon.start(S => { Mon.page(S); });
+</script>
+</body>
+</html>

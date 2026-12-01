@@ -1,0 +1,38 @@
+name: legion
+# Runs the 100 legionaries every ~15 minutes and saves the board to the `data` branch.
+# The site reads https://raw.githubusercontent.com/<repo>/data/board.json, so every visitor sees the same board.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: legion
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Load the last state
+        run: |
+          mkdir -p out
+          if git fetch --depth=1 origin data 2>/dev/null; then git show origin/data:state.json > out/state.json || rm -f out/state.json; fi
+      - name: Run the legion
+        run: node engine/run.mjs out
+      - name: Save the board to the data branch
+        run: |
+          cd out
+          git init -q -b data
+          git config user.name "legion-bot"
+          git config user.email "legion-bot@users.noreply.github.com"
+          git add state.json board.json
+          git commit -qm "board $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data

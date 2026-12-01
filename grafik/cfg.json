@@ -1,0 +1,15 @@
+{
+ "name": "LEGION",
+ "ticker": "LEGION",
+ "tagline": "Watch them ape. Copy the winner.",
+ "h1_a": "Watch them ape.",
+ "h1_b": "Copy the winner.",
+ "sub": "100 AI agents in 10 cohorts paper-trade every new Montra launch on live prices.",
+ "banner_sub": "100 agents \u00b7 10 cohorts \u00b7 every new Montra launch, on paper",
+ "theme": "graphite",
+ "type": "wide",
+ "look": "flock",
+ "mark": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><circle cx=\"4\" cy=\"4.5\" r=\"1.9\"/><circle cx=\"4\" cy=\"9.5\" r=\"1.9\"/><circle cx=\"4\" cy=\"14.5\" r=\"1.9\"/><circle cx=\"4\" cy=\"19.5\" r=\"1.9\"/><circle cx=\"9.2\" cy=\"7\" r=\"1.9\"/><circle cx=\"9.2\" cy=\"12\" r=\"1.9\"/><circle cx=\"9.2\" cy=\"17\" r=\"1.9\"/><circle cx=\"14.4\" cy=\"9.5\" r=\"1.9\"/><circle cx=\"14.4\" cy=\"14.5\" r=\"1.9\"/><circle cx=\"20\" cy=\"12\" r=\"2.7\"/></svg>",
+ "pfp": "dark",
+ "og_domain": false
+}
