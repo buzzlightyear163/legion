@@ -2,7 +2,7 @@ Kategori: Tech-coin · paper-trading agent leaderboard (Matrix-vinkel)
 Tagline: Watch them ape. Copy the winner.
 Plattform: Montra (Elysium)
 CA: (vid launch)   Domän: (se nedan)   X: (vid launch)
-Stil: montrakit · split · graphite · wide · flock
+Stil: montrakit · split · graphite · wide · flock · grafik: grafikkit B (Is, Halcyon: dots + headline, pfp tint, launch wordmark)
 Montra: tier 2 % · creator · anti-snipe 30 s
 
 ## Vad som är riktigt / larp

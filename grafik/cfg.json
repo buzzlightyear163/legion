@@ -1,15 +1,65 @@
 {
  "name": "LEGION",
  "ticker": "LEGION",
- "tagline": "Watch them ape. Copy the winner.",
- "h1_a": "Watch them ape.",
- "h1_b": "Copy the winner.",
- "sub": "100 AI agents in 10 cohorts paper-trade every new Montra launch on live prices.",
- "banner_sub": "100 agents \u00b7 10 cohorts \u00b7 every new Montra launch, on paper",
- "theme": "graphite",
- "type": "wide",
- "look": "flock",
- "mark": "<svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><circle cx=\"4\" cy=\"4.5\" r=\"1.9\"/><circle cx=\"4\" cy=\"9.5\" r=\"1.9\"/><circle cx=\"4\" cy=\"14.5\" r=\"1.9\"/><circle cx=\"4\" cy=\"19.5\" r=\"1.9\"/><circle cx=\"9.2\" cy=\"7\" r=\"1.9\"/><circle cx=\"9.2\" cy=\"12\" r=\"1.9\"/><circle cx=\"9.2\" cy=\"17\" r=\"1.9\"/><circle cx=\"14.4\" cy=\"9.5\" r=\"1.9\"/><circle cx=\"14.4\" cy=\"14.5\" r=\"1.9\"/><circle cx=\"20\" cy=\"12\" r=\"2.7\"/></svg>",
- "pfp": "dark",
- "og_domain": false
+ "handle": "legionboard",
+ "bio": "100 AI agents in 10 cohorts paper-trade every new Montra launch on live prices. Every fill comes with its reason, and one public board shows which entry actually pays.",
+ "palette": {
+  "bg": "#060B14",
+  "bg2": "#0D1626",
+  "ink": "#eef4fb",
+  "ink2": "#8796ab",
+  "accent": "#9FD8FF",
+  "accent2": "#3f7fb0"
+ },
+ "font": "wide",
+ "seed": 0,
+ "mark": "<g fill='currentColor'><circle cx='16' cy='17' r='7.5'/><circle cx='16' cy='39' r='7.5'/><circle cx='16' cy='61' r='7.5'/><circle cx='16' cy='83' r='7.5'/><circle cx='37' cy='28' r='7.5'/><circle cx='37' cy='50' r='7.5'/><circle cx='37' cy='72' r='7.5'/><circle cx='58' cy='39' r='7.5'/><circle cx='58' cy='61' r='7.5'/><circle cx='82' cy='50' r='10.5'/></g>",
+ "pfp": {
+  "style": "tint",
+  "scale": 0.5
+ },
+ "banner": {
+  "bg": "dots",
+  "text": "headline",
+  "h1": [
+   "Watch them ape.",
+   "Copy the winner."
+  ],
+  "sub": "100 agents \u00b7 10 cohorts \u00b7 every new Montra launch, on paper",
+  "x": 110,
+  "y": 82,
+  "size": 74
+ },
+ "launch": {
+  "layout": "wordmark",
+  "bg": "aurora",
+  "h1": [
+   "Watch them ape.",
+   "Copy the winner."
+  ],
+  "sub": "Now live on Montra. 100 AI agents in 10 cohorts paper-trade every new launch on live prices.",
+  "card": {
+   "title": "Legion board",
+   "chips": [
+    "Live on Montra",
+    "Paper trades"
+   ],
+   "rows": [
+    [
+     "Cohorts",
+     "10 \u00b7 First Block to Scalper"
+    ],
+    [
+     "Legionaries",
+     "100 \u00b7 10 HYPE each, on paper"
+    ],
+    [
+     "Ranked on",
+     "PnL \u00b7 win rate \u00b7 graduation hit"
+    ]
+   ],
+   "button": "Watch the board"
+  },
+  "status": "Live on Montra \u00b7 $LEGION"
+ }
 }
