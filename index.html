@@ -1069,13 +1069,13 @@ function renderBoard() {
     const lead = isLive ? w.lead : EX.leader, max = Math.max(...rows.map(r => Math.abs(r[0])));
     const order = rows.map((r, i) => i).sort((a, b) => rows[b][0] - rows[a][0]);
     tb.innerHTML = `<thead><tr><th>#</th><th>Cohort</th><th>PnL · HYPE</th><th>Win rate</th><th>Graduation hit</th><th>Max drawdown</th><th>Trades</th></tr></thead><tbody>` +
-      order.map((i, r) => { const c = rows[i]; return `<tr class="${i === lead ? "lead" : ""}"><td class="rk">${r + 1}</td><td><span class="nm"><b class="k">${ROMAN[i]}</b><span>${COHORTS[i]}<small>${esc(INFO[i][0])}</small></span></span></td><td>${pnlCell(c[0], max)}</td><td>${pc(c[1])}</td><td>${pc(c[2])}</td><td>${c[3] ? "−" + pc(c[3]) : "0%"}</td><td>${c[4]}</td></tr>`; }).join("") + "</tbody>";
+      order.map((i, r) => { const c = rows[i]; return `<tr class="${i === lead ? "lead" : ""}"><td class="rk">${r + 1}</td><td><span class="nm"><b class="k">${ROMAN[i]}</b><span>${COHORTS[i]}<small>${esc(INFO[i][0])}</small></span></span></td><td>${pnlCell(c[0], max)}</td><td>${pc(c[1])}</td><td>${pc(c[2])}</td><td>${c[3] >= .005 ? "−" + pc(c[3]) : "0%"}</td><td>${c[4]}</td></tr>`; }).join("") + "</tbody>";
     more.hidden = true;
   } else {
     const rows = isLive ? w.agents : exampleAgents(), max = Math.max(...rows.map(r => Math.abs(r[0])));
     const order = rows.map((r, i) => i).sort((a, b) => rows[b][0] - rows[a][0]).slice(0, BD.all ? 100 : 15);
     tb.innerHTML = `<thead><tr><th>#</th><th>Legionary</th><th>PnL · HYPE</th><th>Win rate</th><th>Graduation hit</th><th>Max drawdown</th><th>Trades</th></tr></thead><tbody>` +
-      order.map((i, r) => { const c = rows[i]; return `<tr><td class="rk">${r + 1}</td><td><span class="nm"><b class="k">${ROMAN[Math.floor(i / 10)]}</b><span class="mono">${agentId(i)}<small style="font-family:var(--sans)">${COHORTS[Math.floor(i / 10)]}</small></span></span></td><td>${pnlCell(c[0], max)}</td><td>${pc(c[1])}</td><td>${pc(c[2])}</td><td>${c[3] ? "−" + pc(c[3]) : "0%"}</td><td>${c[4]}</td></tr>`; }).join("") + "</tbody>";
+      order.map((i, r) => { const c = rows[i]; return `<tr><td class="rk">${r + 1}</td><td><span class="nm"><b class="k">${ROMAN[Math.floor(i / 10)]}</b><span class="mono">${agentId(i)}<small style="font-family:var(--sans)">${COHORTS[Math.floor(i / 10)]}</small></span></span></td><td>${pnlCell(c[0], max)}</td><td>${pc(c[1])}</td><td>${pc(c[2])}</td><td>${c[3] >= .005 ? "−" + pc(c[3]) : "0%"}</td><td>${c[4]}</td></tr>`; }).join("") + "</tbody>";
     more.hidden = false; more.textContent = BD.all ? "Show top 15" : "Show all 100";
   }
 }
