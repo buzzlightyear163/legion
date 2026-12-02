@@ -33,6 +33,7 @@ jobs:
           git init -q -b data
           git config user.name "legion-bot"
           git config user.email "legion-bot@users.noreply.github.com"
-          git add state.json board.json
+          printf '{ "git": { "deploymentEnabled": false } }\n' > vercel.json
+          git add state.json board.json vercel.json
           git commit -qm "board $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data
