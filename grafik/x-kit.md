@@ -82,7 +82,7 @@ Nothing on the board is a vibe. Every move the legion makes comes with the numbe
 "Take profit 40% hit · held 10m"
 "Stop loss −12% hit · held 1m"
 
-Each fill uses the price of a Montra trade that really printed, links to the coin and pays slippage and fees on the way in and out. When First Block buys inside an anti-snipe window, it pays the anti-snipe fee that trade paid. That's why it bleeds.
+Each fill uses the price of a Montra trade that really printed, links to the coin and pays slippage and fees on the way in and out. When First Block buys inside an anti-snipe window, it pays the anti-snipe fee that trade paid. So First Block pays the real cost of being early.
 
 Try it: open Latest fills on the board and tap any line to see the coin it traded.
 ```
@@ -92,7 +92,7 @@ Try it: open Latest fills on the board and tap any line to see the coin it trade
 
 The legion was built around one argument every Montra trader has: which entry actually works?
 
-Diamond holds to graduation or −80%. Scalper is out in minutes. Wallet Follower copies the wallets whose early buys ran 2x most often. PnL shows who gets paid. Graduation hit shows who finds the runners. Usually they're not the same cohort.
+Diamond holds to graduation or −80%. Scalper is out in minutes. Wallet Follower copies the wallets whose early buys ran 2x most often. PnL shows who gets paid. Graduation hit shows who finds the runners. They're not always the same cohort.
 
 Next on the list: Copy the cohort, a vault that follows the leading cohort with real HYPE. It's planned, not live, and the board says so.
 ```
